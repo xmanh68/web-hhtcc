@@ -1,7 +1,7 @@
 // Website Công ty Hoàng Hà (hhtcc.vn) chạy trên Cloudflare Workers + D1.
 // Trang công khai được dựng tại máy chủ; ảnh, CSS, trang quản trị nằm trong thư mục public/.
 import { Marked } from "marked";
-import { company, vision, mission, values, services, licenses } from "./content.js";
+import { company, vision, mission, values, services, licenses, projects, maps } from "./content.js";
 
 /* ---------- tiện ích ---------- */
 const esc = (s = "") =>
@@ -93,6 +93,7 @@ const NAV = [
   ["/gioi-thieu", "Giới thiệu"],
   ["/linh-vuc-hoat-dong", "Lĩnh vực hoạt động"],
   ["/nang-luc", "Năng lực"],
+  ["/du-an", "Dự án"],
   ["/tin-tuc", "Tin tức"],
   ["/lien-he", "Liên hệ"],
 ];
@@ -119,24 +120,27 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith("/") ? orig
 <link rel="alternate" type="application/rss+xml" title="Tin tức Hoàng Hà" href="/tin-tuc/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=1">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Roboto+Condensed:wght@700&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
 <header class="site-header">
   <div class="wrap header-row">
     <a class="brand" href="/" aria-label="${esc(company.name)}, về trang chủ">
-      ${brandMark()}
-      <span class="brand-text"><strong>Hoàng Hà</strong><small>Tư vấn Xây dựng Thương mại</small></span>
+      <img class="brand-logo" src="/assets/logo.png" width="240" height="172" alt="Logo Hoàng Hà">
+      <span class="brand-names">
+        <span class="name-vi">${esc(company.name)}</span>
+        <span class="name-en">${esc(company.englishName)}</span>
+      </span>
     </a>
-    <nav class="nav nav-desktop" aria-label="Chính">${nav}</nav>
+    <a class="header-call" href="tel:${company.phoneHref}"><small>Điện thoại</small>${company.phone}</a>
     <details class="menu">
       <summary>Menu</summary>
       <nav class="nav" aria-label="Chính (di động)">${nav}</nav>
     </details>
-    <a class="header-call" href="tel:${company.phoneHref}">${company.phone}</a>
   </div>
+  <div class="navbar"><nav class="wrap nav nav-desktop" aria-label="Chính">${nav}</nav></div>
 </header>
 <main id="noi-dung">
 ${body}
@@ -144,8 +148,9 @@ ${body}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
+      <img class="footer-logo" src="/assets/logo.png" width="120" height="86" alt="">
       <p class="footer-name">${esc(company.name)}</p>
-      <p class="muted">${esc(company.englishName)}</p>
+      <p class="footer-en">${esc(company.englishName)}</p>
       <p class="muted">Mã số thuế ${company.taxCode}</p>
     </div>
     <div>
@@ -166,17 +171,6 @@ ${body}
 <a class="call-fab" href="tel:${company.hotlineHref}" aria-label="Gọi ${company.hotline}">Gọi ngay</a>
 </body>
 </html>`;
-}
-
-function brandMark() {
-  // Ký hiệu: phao tiêu báo hiệu trên hai đường đẳng sâu
-  return `<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-  <rect width="40" height="40" rx="6" fill="#0E2A3B"/>
-  <path d="M4 27c6-3 10 3 16 0s10-3 16 0" fill="none" stroke="#5E8FA3" stroke-width="1.6"/>
-  <path d="M4 33c6-3 10 3 16 0s10-3 16 0" fill="none" stroke="#5E8FA3" stroke-width="1.6"/>
-  <path d="M15 24 20 8l5 16z" fill="#E3B23C"/>
-  <rect x="17.5" y="15" width="5" height="3" fill="#0E2A3B"/>
-</svg>`;
 }
 
 /* Hình nền đầu trang: hải đồ với các đường đẳng sâu, số đo độ sâu và luồng tàu có phao báo hiệu */
@@ -220,6 +214,81 @@ function heroChart() {
 </svg>`;
 }
 
+/* ---------- dự án và bản đồ ---------- */
+const projImg = (p, i = 0) => (p.images && p.images[i] ? `/assets/du-an/${p.images[i]}` : "");
+
+function projectCards(list) {
+  return `<ul class="project-grid">${list
+    .map(
+      (p) => `<li>
+  <a href="/du-an/${p.slug}">
+    <img src="${projImg(p)}" alt="${esc(p.title)}" loading="lazy" width="900" height="600">
+    <span class="p-group">${esc(p.group)}</span>
+    <span class="p-title">${esc(p.title)}</span>
+    ${p.scope ? `<span class="p-scope">${esc(p.scope)}</span>` : ""}
+  </a>
+</li>`
+    )
+    .join("")}</ul>`;
+}
+
+function mapBlock() {
+  return `<section class="map-band" aria-labelledby="ban-do">
+  <div class="wrap map-grid">
+    <div class="map-info">
+      <h2 id="ban-do">Địa chỉ</h2>
+      <p><span class="muted">Trụ sở chính</span><br>${esc(company.headOffice)}</p>
+      <p><span class="muted">Văn phòng đại diện</span><br>${esc(company.repOffice)}</p>
+      <p><span class="muted">Điện thoại</span><br><a href="tel:${company.phoneHref}">${company.phone}</a> · <a href="tel:${company.hotlineHref}">${company.hotline}</a></p>
+      <p><a class="link-more" href="${maps.headOfficeLink}" target="_blank" rel="noopener">Mở chỉ đường trên Google Maps</a></p>
+    </div>
+    <iframe class="map" title="Bản đồ vị trí Công ty Hoàng Hà" src="${maps.headOffice}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  </div>
+</section>`;
+}
+
+function pageProjects(origin) {
+  const body = `
+<section class="page-head">
+  <div class="wrap">
+    <h1>Dự án đã thực hiện</h1>
+    <p class="lead">Một số dự án tiêu biểu Hoàng Hà đã tham gia tư vấn thiết kế, giám sát thi công.</p>
+  </div>
+</section>
+<section class="section wrap">${projectCards(projects)}</section>`;
+  return layout({ title: "Dự án", path: "/du-an", body, origin, description: "Các dự án Công ty Hoàng Hà đã thực hiện: cảng biển, nạo vét luồng hàng hải, khu công nghiệp, kho cảng." });
+}
+
+function pageProject(origin, slug) {
+  const p = projects.find((x) => x.slug === slug);
+  if (!p) return null;
+  const facts = [
+    ["Chủ đầu tư", p.client],
+    ["Đại diện chủ đầu tư", p.representative],
+    ["Địa điểm", p.location],
+    ["Thời gian", p.time],
+    ["Phạm vi công việc của Hoàng Hà", p.scope],
+    ["Nhóm công trình", p.group],
+  ].filter(([, v]) => v);
+  const others = projects.filter((x) => x.slug !== slug).slice(0, 3);
+  const body = `
+<article class="project wrap">
+  <p class="crumbs"><a href="/du-an">Dự án</a></p>
+  <h1>${esc(p.title)}</h1>
+  <div class="project-top">
+    <img class="project-cover" src="${projImg(p)}" alt="${esc(p.title)}">
+    <dl class="facts compact">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+  </div>
+  ${p.items ? `<h2>Các hạng mục</h2><ul class="ticks one">${p.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
+  ${p.images.length > 1 ? `<h2>Hình ảnh</h2><div class="gallery">${p.images.slice(1).map((im) => `<a href="/assets/du-an/${im}" target="_blank" rel="noopener"><img src="/assets/du-an/${im}" alt="${esc(p.title)}" loading="lazy"></a>`).join("")}</div>` : ""}
+</article>
+<section class="section wrap more-projects">
+  <div class="section-head"><h2>Dự án khác</h2><a class="link-more" href="/du-an">Tất cả dự án</a></div>
+  ${projectCards(others)}
+</section>`;
+  return layout({ title: p.title, path: `/du-an/${p.slug}`, body, origin, image: projImg(p), description: [p.scope, p.client, p.location].filter(Boolean).join(". ") || p.title });
+}
+
 /* ---------- các trang ---------- */
 async function latestPosts(env, limit = 3) {
   if (!env.DB) return [];
@@ -259,7 +328,7 @@ async function pageHome(env, origin) {
     <p class="hero-lead">${esc(company.name)} đồng hành cùng chủ đầu tư ở mọi bước của dự án cảng biển, luồng hàng hải, đường thủy nội địa, cầu đường, dân dụng và hạ tầng kỹ thuật từ năm ${company.since}.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="/linh-vuc-hoat-dong">Xem lĩnh vực hoạt động</a>
-      <a class="btn btn-ghost" href="/lien-he">Liên hệ tư vấn</a>
+      <a class="btn btn-ghost" href="/du-an">Xem dự án đã thực hiện</a>
     </div>
   </div>
   <div class="hero-legend wrap" aria-label="Chứng chỉ năng lực hạng I">
@@ -298,27 +367,24 @@ async function pageHome(env, origin) {
 
 <section class="section wrap">
   <div class="section-head">
+    <h2>Dự án đã thực hiện</h2>
+    <a class="link-more" href="/du-an">Tất cả dự án</a>
+  </div>
+  ${projectCards(projects.slice(0, 6))}
+</section>
+
+<section class="section wrap">
+  <div class="section-head">
     <h2>Tin tức</h2>
     <a class="link-more" href="/tin-tuc">Tất cả bài viết</a>
   </div>
   ${posts.length ? postRows(posts) : `<p class="empty">Chưa có bài viết nào. Bài viết mới sẽ hiện ở đây ngay khi được đăng.</p>`}
 </section>
 
-${contactBand()}
+${mapBlock()}
+
 `;
   return layout({ title: "Trang chủ", path: "/", body, origin });
-}
-
-function contactBand() {
-  return `<section class="contact-band">
-  <div class="wrap contact-band-inner">
-    <div>
-      <h2>Cần tư vấn cho dự án của anh chị?</h2>
-      <p>Gọi ${company.phone} hoặc ${company.hotline}, hoặc gửi yêu cầu, chúng tôi sẽ liên hệ lại.</p>
-    </div>
-    <a class="btn btn-primary" href="/lien-he">Gửi yêu cầu tư vấn</a>
-  </div>
-</section>`;
 }
 
 function pageAbout(origin) {
@@ -360,7 +426,7 @@ function pageAbout(origin) {
   <h2>Giá trị cốt lõi</h2>
   <dl class="pairs values">${values.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
 </section>
-${contactBand()}`;
+`;
   return layout({ title: "Giới thiệu", path: "/gioi-thieu", body, origin, description: company.intro[0] });
 }
 
@@ -385,7 +451,7 @@ function pageServices(origin) {
     )
     .join("")}
 </div>
-${contactBand()}`;
+`;
   return layout({ title: "Lĩnh vực hoạt động", path: "/linh-vuc-hoat-dong", body, origin });
 }
 
@@ -423,7 +489,7 @@ function pageCapability(origin) {
   <h2>Thi công</h2>
   <dl class="pairs">${licenses.find(([n]) => n === "Thi công")[1].map(([k, g]) => `<div><dt>${esc(k)}</dt><dd><span class="grade g${g.length}">Hạng ${g}</span></dd></div>`).join("")}</dl>
 </section>
-${contactBand()}`;
+`;
   return layout({ title: "Năng lực", path: "/nang-luc", body, origin, description: "Chứng chỉ năng lực hoạt động xây dựng của Công ty Hoàng Hà: hạng I thiết kế, giám sát, quản lý dự án công trình giao thông và khảo sát địa hình." });
 }
 
@@ -465,6 +531,10 @@ function pageContact(origin, state = "") {
     <label class="hp" aria-hidden="true">Để trống ô này<input name="website" tabindex="-1" autocomplete="off"></label>
     <button class="btn btn-primary" type="submit">Gửi yêu cầu</button>
   </form>
+</section>
+<section class="wrap contact-map">
+  <iframe class="map" title="Bản đồ vị trí Công ty Hoàng Hà" src="${maps.headOffice}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  <p><a class="link-more" href="${maps.headOfficeLink}" target="_blank" rel="noopener">Mở chỉ đường trên Google Maps</a></p>
 </section>`;
   return layout({ title: "Liên hệ", path: "/lien-he", body, origin });
 }
@@ -514,7 +584,7 @@ async function pageNewsPost(env, origin, slug) {
   ${cover ? `<img class="article-cover" src="${esc(cover)}" alt="">` : ""}
   <div class="prose article-body">${renderMarkdown(p.content)}</div>
 </article>
-${contactBand()}`;
+`;
   return layout({ title: p.title, path: `/tin-tuc/${p.slug}`, body, origin, description: p.summary, image: cover });
 }
 
@@ -710,7 +780,7 @@ async function handleApi(request, env, url) {
 
 /* ---------- sitemap, rss ---------- */
 async function sitemap(env, origin) {
-  const fixed = NAV.map(([h]) => h);
+  const fixed = NAV.map(([h]) => h).concat(projects.map((p) => `/du-an/${p.slug}`));
   let posts = [];
   if (env.DB) {
     try {
@@ -740,7 +810,6 @@ const REDIRECTS = {
   "/gioi-thieu/co-cau-to-chuc": "/gioi-thieu",
   "/gioi-thieu/can-bo-chu-chot": "/gioi-thieu",
   "/gioi-thieu/chung-chi-chung-nhan": "/nang-luc",
-  "/du-an": "/linh-vuc-hoat-dong",
   "/quan-he-co-dong": "/gioi-thieu",
   "/tuyen-dung": "/lien-he",
   "/video": "/tin-tuc",
@@ -767,7 +836,8 @@ export default {
       return Response.redirect(new URL((REDIRECTS[p] || p) + (REDIRECTS[p] ? "" : url.search), origin), 301);
     }
     if (REDIRECTS[path]) return Response.redirect(new URL(REDIRECTS[path], origin), 301);
-    if (/^\/(du-an|nhom|tuyen-dung|video)\//.test(path)) return Response.redirect(new URL("/linh-vuc-hoat-dong", origin), 301);
+    if (/^\/nhom\//.test(path)) return Response.redirect(new URL("/du-an", origin), 301);
+    if (/^\/(tuyen-dung|video)\//.test(path)) return Response.redirect(new URL("/tin-tuc", origin), 301);
 
     if (path === "/lien-he" && request.method === "POST") return handleContactPost(request, env);
     if (request.method !== "GET" && request.method !== "HEAD") return new Response("Method not allowed", { status: 405 });
@@ -777,10 +847,16 @@ export default {
       case "/gioi-thieu": return html(pageAbout(origin));
       case "/linh-vuc-hoat-dong": return html(pageServices(origin));
       case "/nang-luc": return html(pageCapability(origin));
+      case "/du-an": return html(pageProjects(origin));
       case "/lien-he": return html(pageContact(origin, url.searchParams.get("gui") || ""), 200, url.searchParams.get("gui") ? { "cache-control": "no-store" } : {});
       case "/tin-tuc": return html(await pageNewsList(env, origin, Math.max(1, parseInt(url.searchParams.get("trang")) || 1)));
       case "/tin-tuc/rss.xml": return rss(env, origin);
       case "/sitemap.xml": return sitemap(env, origin);
+    }
+    const pm = path.match(/^\/du-an\/([a-z0-9-]+)$/);
+    if (pm) {
+      const page = pageProject(origin, pm[1]);
+      if (page) return html(page);
     }
     const m = path.match(/^\/tin-tuc\/([a-z0-9-]+)$/);
     if (m) {

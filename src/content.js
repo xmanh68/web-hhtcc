@@ -136,3 +136,82 @@ export const licenses = [
     ["Giao thông cảng đường thủy", "III"], ["Giao thông cầu đường bộ", "III"], ["Hạ tầng kỹ thuật (cấp, thoát nước)", "III"], ["Dân dụng", "III"], ["Công nghiệp", "III"],
   ]],
 ];
+
+// Dự án đã thực hiện (lấy từ hhtcc.vn/du-an). Ảnh nằm trong public/assets/du-an/.
+// Thêm dự án mới: chép một khối { ... } và sửa nội dung, ảnh đặt cùng thư mục.
+export const projects = [
+  {
+    slug: "hoa-sinh-vam-co",
+    title: "Kho – Cảng tổng hợp Hóa Sinh Vàm Cỏ Đồng Nai",
+    group: "Giao thông thủy",
+    client: "Công ty Cổ phần Hóa sinh Vàm Cỏ Đồng Nai",
+    location: "Huyện Nhơn Trạch, tỉnh Đồng Nai",
+    time: "Từ năm 2017",
+    scope: "Tư vấn giám sát thi công xây dựng",
+    images: ["hoa-sinh-1.jpg", "hoa-sinh-2.jpg", "hoa-sinh-3.jpg"],
+    items: [
+      "Công trình thủy: cầu cảng cho tàu trọng tải đến 30.000 DWT, nạo vét khu nước trước bến, kè bảo vệ bờ; hệ thống PCCC, cấp điện, cấp nước và đường ống vận tải cho cầu cảng",
+      "Công trình dân dụng: nhà văn phòng và các hạng mục phụ trợ (nhà ăn, nhà bao che thiết bị cầu cảng, cổng, tường rào, nhà bảo vệ, nhà để xe, nhà bơm và đặt máy phát điện…)",
+      "Công trình công nghiệp: cụm bể chứa hóa chất, cụm bể chứa axit, nhà bơm hóa chất, nhà xuất xitéc, nhà cân, nhà kho, nhà đóng phuy, kho chứa phuy; đường dây hạ thế, trung thế và trạm biến áp, máy phát điện",
+      "Công trình hạ tầng kỹ thuật: san nền, cấp nước, thoát nước, xử lý nước thải, cây xanh, chiếu sáng, cảnh quan",
+      "Công trình giao thông: đường giao thông nội bộ; hệ thống PCCC và các công trình phụ trợ khác của cảng",
+    ],
+  },
+  {
+    slug: "nao-vet-duy-tu-luong-hang-hai",
+    title: "Nạo vét duy tu các tuyến luồng hàng hải",
+    group: "Giao thông thủy",
+    client: "Cục Hàng hải Việt Nam",
+    representative: "Tổng Công ty Bảo đảm an toàn hàng hải miền Nam / miền Bắc",
+    images: ["nao-vet-1.jpg", "nao-vet-2.jpg", "nao-vet-3.jpg"],
+  },
+  {
+    slug: "ttciz",
+    title: "Khu công nghiệp Thành Thành Công (TTCIZ)",
+    group: "Hạ tầng kỹ thuật",
+    client: "Công ty Cổ phần Khu công nghiệp Thành Thành Công",
+    location: "Khu phố An Hội, phường An Hòa, thị xã Trảng Bàng, tỉnh Tây Ninh",
+    time: "Từ năm 2019",
+    scope: "Tư vấn giám sát thi công xây dựng",
+    images: ["ttciz-1.jpg", "ttciz-2.jpg"],
+    items: [
+      "Giám sát thi công san lấp mặt bằng",
+      "Giám sát thi công đường nội bộ",
+      "Giám sát thi công trạm bơm nước thải và hệ thống đường ống",
+      "Giám sát thi công nhà máy xử lý nước sạch",
+      "Giám sát thi công hệ thống cống hộp",
+      "Giám sát thi công nạo vét kênh sinh thái",
+    ],
+  },
+  {
+    slug: "tan-cang-phu-huu",
+    title: "Nâng cấp cảng Tân Cảng – Phú Hữu",
+    group: "Giao thông thủy",
+    images: ["tan-cang-phu-huu-1.jpg", "tan-cang-phu-huu-2.jpg"],
+  },
+  {
+    slug: "vict",
+    title: "Nạo vét duy tu khu nước trước bến cầu tàu – Cảng VICT",
+    group: "Giao thông thủy",
+    images: ["vict-1.jpg", "vict-2.jpg"],
+  },
+  {
+    slug: "kho-hang-tong-hop-3000m2",
+    title: "Kho hàng tổng hợp 3.000 m² tại Cảng Vinalines Hậu Giang",
+    group: "Dân dụng và công nghiệp",
+    scope: "Thiết kế",
+    images: ["kho-hang-1.jpg"],
+  },
+  {
+    slug: "ben-nghe",
+    title: "Cảng Bến Nghé",
+    group: "Giao thông thủy",
+    images: ["ben-nghe-1.jpg", "ben-nghe-2.jpg"],
+  },
+];
+
+// Bản đồ (Google Maps, không cần khóa)
+export const maps = {
+  headOffice: "https://maps.google.com/maps?q=C%C3%B4ng%20ty%20CP%20t%C6%B0%20v%E1%BA%A5n%20x%C3%A2y%20d%E1%BB%B1ng%20th%C6%B0%C6%A1ng%20m%E1%BA%A1i%20ho%C3%A0ng%20h%C3%A0&t=m&z=15&output=embed&iwloc=near",
+  headOfficeLink: "https://www.google.com/maps/search/?api=1&query=C%C3%B4ng+ty+CP+t%C6%B0+v%E1%BA%A5n+x%C3%A2y+d%E1%BB%B1ng+th%C6%B0%C6%A1ng+m%E1%BA%A1i+ho%C3%A0ng+h%C3%A0",
+};
