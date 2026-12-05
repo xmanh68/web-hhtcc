@@ -196,11 +196,7 @@ export const projects = [
       "Che chắn cho tàu đến 70.000 tấn neo đậu tại các bến số 4, 5, 6, 7",
       "Tổng mức đầu tư khoảng 757 tỷ đồng, vốn ngân sách nhà nước",
     ],
-    images: ["https://upload.wikimedia.org/wikipedia/commons/7/7d/Pilot_boat%2C_Chan_May_-_port_for_Danang%2C_Vietnam.jpg"],
-    illustrative: "Cảng Chân Mây năm 2009",
-    credits: [
-      { text: "Pilot boat, Chan May – Bruce Tuten, CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Pilot_boat,_Chan_May_-_port_for_Danang,_Vietnam.jpg" },
-    ],
+    images: ["chan-may-1.jpg"],
   },
   {
     slug: "cang-chu-lai",
