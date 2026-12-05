@@ -287,6 +287,7 @@ function pageProject(origin, slug) {
   const p = projects.find((x) => x.slug === slug);
   if (!p) return null;
   const facts = [
+    ["Cấp quyết định đầu tư", p.approver],
     ["Chủ đầu tư", p.client],
     ["Đại diện chủ đầu tư", p.representative],
     ["Địa điểm", p.location],

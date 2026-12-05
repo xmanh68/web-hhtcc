@@ -141,17 +141,23 @@ export const licenses = [
 // Thêm dự án mới: chép một khối { ... } và sửa nội dung, ảnh đặt cùng thư mục.
 export const projects = [
   // Hai dự án luồng tàu do anh Mạnh bổ sung (05/12/2026). Chưa có ảnh: khi có ảnh, chép vào
-  // public/assets/du-an/ và ghi tên tệp vào "images". Chủ đầu tư, phạm vi công việc: bổ sung khi có căn cứ.
+  // public/assets/du-an/ và ghi tên tệp vào "images".
   {
     slug: "luong-quy-nhon-50000-dwt",
     title: "Nâng cấp luồng Quy Nhơn cho tàu biển 50.000 DWT",
     group: "Hàng hải",
+    approver: "Bộ Giao thông vận tải (nay là Bộ Xây dựng)",
+    client: "Ban Quản lý dự án Hàng hải và Đường thủy",
+    scope: "Tư vấn giám sát thi công xây dựng",
     images: [],
   },
   {
     slug: "nang-cap-luong-cai-mep",
-    title: "Nâng cấp luồng Cái Mép",
+    title: "Nâng cấp luồng Cái Mép cho tàu 160.000 DWT",
     group: "Hàng hải",
+    approver: "Bộ Giao thông vận tải (nay là Bộ Xây dựng)",
+    client: "Ban Quản lý dự án Hàng hải và Đường thủy",
+    scope: "Tư vấn giám sát thi công xây dựng",
     time: "Từ năm 2022 đến năm 2024",
     images: [],
   },
@@ -246,5 +252,5 @@ export const stats = [
   { value: "2008", label: "Năm thành lập" },
   { value: "Hạng I", label: "Thiết kế, giám sát, quản lý dự án công trình giao thông" },
   { value: "6", label: "Lĩnh vực hoạt động" },
-  { value: "50.000 DWT", label: "Cỡ tàu lớn nhất trong các dự án đã thực hiện (luồng Quy Nhơn)" },
+  { value: "160.000 DWT", label: "Cỡ tàu lớn nhất trong các dự án đã thực hiện (luồng Cái Mép)" },
 ];
