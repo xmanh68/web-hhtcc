@@ -123,7 +123,7 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith("/") ? orig
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=9">
+<link rel="stylesheet" href="/assets/style.css?v=10">
 </head>
 <body>
 <a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
@@ -218,14 +218,16 @@ function heroChart() {
 }
 
 /* ---------- dự án và bản đồ ---------- */
-const projImg = (p, i = 0) => (p.images && p.images[i] ? `/assets/du-an/${p.images[i]}` : "/assets/du-an/cho-anh.svg");
+const imgUrl = (im) => (/^https?:\/\//.test(im) ? im : `/assets/du-an/${im}`);
+const projImg = (p, i = 0) => (p.images && p.images[i] ? imgUrl(p.images[i]) : "/assets/du-an/cho-anh.svg");
+const illusTag = (p) => (p.illustrative ? `<span class="illus">Ảnh minh họa</span>` : "");
 
 function projectCards(list) {
   return `<ul class="project-grid">${list
     .map(
       (p) => `<li>
   <a href="/du-an/${p.slug}">
-    <img src="${projImg(p)}" alt="${esc(p.title)}" loading="lazy" width="900" height="600">
+    ${illusTag(p)}<img src="${projImg(p)}" alt="${esc(p.title)}" loading="lazy" width="900" height="600">
     <span class="p-group">${esc(p.group)}</span>
     <span class="p-title">${esc(p.title)}</span>
     ${p.scope ? `<span class="p-scope">${esc(p.scope)}</span>` : ""}
@@ -240,7 +242,7 @@ function projectMosaic(list) {
     .map(
       (p, i) => `<li class="reveal${i === 0 ? " big" : ""}">
   <a href="/du-an/${p.slug}">
-    <img src="${projImg(p)}" alt="" loading="lazy">
+    ${illusTag(p)}<img src="${projImg(p)}" alt="" loading="lazy">
     <span class="m-text"><span class="p-group">${esc(p.group)}</span><span class="m-title">${esc(p.title)}</span>${p.scope ? `<span class="m-scope">${esc(p.scope)}</span>` : ""}</span>
   </a>
 </li>`
@@ -305,7 +307,8 @@ function pageProject(origin, slug) {
     <dl class="facts compact">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
   </div>
   ${p.items ? `<h2>Các hạng mục</h2><ul class="ticks one">${p.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
-  ${p.images.length > 1 ? `<h2>Hình ảnh</h2><div class="gallery">${p.images.slice(1).map((im) => `<a href="/assets/du-an/${im}" target="_blank" rel="noopener"><img src="/assets/du-an/${im}" alt="${esc(p.title)}" loading="lazy"></a>`).join("")}</div>` : ""}
+  ${p.images.length > 1 ? `<h2>Hình ảnh</h2><div class="gallery">${p.images.slice(1).map((im) => `<a href="${imgUrl(im)}" target="_blank" rel="noopener"><img src="${imgUrl(im)}" alt="${esc(p.title)}" loading="lazy"></a>`).join("")}</div>` : ""}
+  ${p.illustrative ? `<p class="credits"><b>Ảnh minh họa:</b> ${esc(p.illustrative)}, không phải ảnh chụp tại dự án. Nguồn Wikimedia Commons: ${(p.credits || []).map((c) => `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.text)}</a>`).join("; ")}.</p>` : ""}
 </article>
 <section class="section wrap more-projects">
   <div class="section-head"><h2>Dự án khác</h2><a class="link-more" href="/du-an">Tất cả dự án</a></div>
@@ -401,7 +404,7 @@ async function pageHome(env, origin) {
     <h2>Dự án đã thực hiện</h2>
     <a class="link-more" href="/du-an">Tất cả dự án</a>
   </div>
-  ${projectMosaic(projects.filter((p) => p.images.length).slice(0, 5))}
+  ${projectMosaic(projects.filter((p) => p.images.length && !p.illustrative).slice(0, 5))}
 </div></section>
 
 <section class="section screen" data-name="Tin tức"><div class="wrap">

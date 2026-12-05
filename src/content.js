@@ -140,8 +140,8 @@ export const licenses = [
 // Dự án đã thực hiện (lấy từ hhtcc.vn/du-an). Ảnh nằm trong public/assets/du-an/.
 // Thêm dự án mới: chép một khối { ... } và sửa nội dung, ảnh đặt cùng thư mục.
 export const projects = [
-  // Hai dự án luồng tàu do anh Mạnh bổ sung (05/12/2026). Chưa có ảnh: khi có ảnh, chép vào
-  // public/assets/du-an/ và ghi tên tệp vào "images".
+  // Hai dự án luồng tàu do anh Mạnh bổ sung (05/12/2026). Đang dùng ảnh minh họa từ Wikimedia Commons;
+  // khi có ảnh dự án thật: chép vào public/assets/du-an/, ghi tên tệp vào "images", xóa "illustrative" và "credits".
   {
     slug: "luong-quy-nhon-50000-dwt",
     title: "Nâng cấp luồng Quy Nhơn cho tàu biển 50.000 DWT",
@@ -149,7 +149,18 @@ export const projects = [
     approver: "Bộ Giao thông vận tải (nay là Bộ Xây dựng)",
     client: "Ban Quản lý dự án Hàng hải và Đường thủy",
     scope: "Tư vấn giám sát thi công xây dựng",
-    images: [],
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Thi_Nai_Port_Containers.JPG/1280px-Thi_Nai_Port_Containers.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Thi_Nai_Port_Containers_2.JPG/1280px-Thi_Nai_Port_Containers_2.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/f/ff/Quy_Nhon_Port.jpg",
+    ],
+    // Ảnh minh họa (không phải ảnh do công ty chụp tại dự án), giấy phép tự do trên Wikimedia Commons.
+    illustrative: "Cảng Quy Nhơn và cảng Thị Nại (TP. Quy Nhơn)",
+    credits: [
+      { text: "Thi Nai Port Containers – Dragfyre, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Thi_Nai_Port_Containers.JPG" },
+      { text: "Thi Nai Port Containers 2 – Dragfyre, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Thi_Nai_Port_Containers_2.JPG" },
+      { text: "Quy Nhon Port – BertholdD, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Quy_Nhon_Port.jpg" },
+    ],
   },
   {
     slug: "nang-cap-luong-cai-mep",
@@ -159,7 +170,17 @@ export const projects = [
     client: "Ban Quản lý dự án Hàng hải và Đường thủy",
     scope: "Tư vấn giám sát thi công xây dựng",
     time: "Từ năm 2022 đến năm 2024",
-    images: [],
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/VN-Phu-My-Hafen-3.jpg/1280px-VN-Phu-My-Hafen-3.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/VN-Phu-My-Hafen-1.jpg/1280px-VN-Phu-My-Hafen-1.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/VN-Phu-My-Hafen-2.jpg/1280px-VN-Phu-My-Hafen-2.jpg",
+    ],
+    illustrative: "Cảng Phú Mỹ trong khu vực cảng Cái Mép – Thị Vải",
+    credits: [
+      { text: "VN-Phu-My-Hafen-3 – Balou46, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:VN-Phu-My-Hafen-3.jpg" },
+      { text: "VN-Phu-My-Hafen-1 – Balou46, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:VN-Phu-My-Hafen-1.jpg" },
+      { text: "VN-Phu-My-Hafen-2 – Balou46, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:VN-Phu-My-Hafen-2.jpg" },
+    ],
   },
   {
     slug: "hoa-sinh-vam-co",

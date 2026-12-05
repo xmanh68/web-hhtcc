@@ -493,3 +493,9 @@ a[href^="tel:"]:hover, a[href^="mailto:"]:hover { color: var(--brand-orange); }
 body { font-size: 15px; }
 h1, h2, h3 { letter-spacing: -0.015em; }
 .hero-photo h1 { letter-spacing: -0.02em; }
+
+/* Ảnh minh họa (dự án chưa có ảnh thật) */
+.project-grid a { position: relative; }
+.illus { position: absolute; top: 8px; left: 8px; z-index: 2; background: rgba(16,34,110,.85); color: #fff; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 3px; letter-spacing: .02em; }
+.credits { font-size: 13px; color: var(--muted, #5b6478); margin-top: 14px; line-height: 1.5; }
+.credits a { color: inherit; }
