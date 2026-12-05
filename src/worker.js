@@ -1,7 +1,7 @@
 // Website Công ty Hoàng Hà (hhtcc.vn) chạy trên Cloudflare Pages (chế độ _worker.js) + D1.
 // Trang công khai được dựng tại máy chủ; ảnh, CSS, trang quản trị nằm trong thư mục public/.
 import { Marked } from "marked";
-import { company, vision, mission, values, services, licenses, projects, maps } from "./content.js";
+import { company, vision, mission, values, services, licenses, projects, maps, heroSlides, stats } from "./content.js";
 
 /* ---------- tiện ích ---------- */
 const esc = (s = "") =>
@@ -121,7 +121,7 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith("/") ? orig
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=3">
+<link rel="stylesheet" href="/assets/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
@@ -169,6 +169,7 @@ ${body}
   </div>
 </footer>
 <a class="call-fab" href="tel:${company.hotlineHref}" aria-label="Gọi ${company.hotline}">Gọi ngay</a>
+<script src="/assets/site.js?v=1" defer></script>
 </body>
 </html>`;
 }
@@ -226,6 +227,19 @@ function projectCards(list) {
     <span class="p-group">${esc(p.group)}</span>
     <span class="p-title">${esc(p.title)}</span>
     ${p.scope ? `<span class="p-scope">${esc(p.scope)}</span>` : ""}
+  </a>
+</li>`
+    )
+    .join("")}</ul>`;
+}
+
+function projectMosaic(list) {
+  return `<ul class="mosaic">${list
+    .map(
+      (p, i) => `<li class="reveal${i === 0 ? " big" : ""}">
+  <a href="/du-an/${p.slug}">
+    <img src="${projImg(p)}" alt="" loading="lazy">
+    <span class="m-text"><span class="p-group">${esc(p.group)}</span><span class="m-title">${esc(p.title)}</span>${p.scope ? `<span class="m-scope">${esc(p.scope)}</span>` : ""}</span>
   </a>
 </li>`
     )
@@ -321,25 +335,27 @@ function postRows(posts) {
 async function pageHome(env, origin) {
   const posts = await latestPosts(env, 4);
   const body = `
-<section class="hero">
-  ${heroChart()}
+<section class="hero hero-photo" aria-label="Giới thiệu">
+  <div class="slides">
+    ${heroSlides.map((sl, i) => `<figure class="slide${i === 0 ? " on" : ""}" style="background-image:url('${esc(sl.img)}')"><figcaption><a href="${esc(sl.link)}">${esc(sl.caption)}</a></figcaption></figure>`).join("")}
+  </div>
   <div class="wrap hero-inner">
     <h1>Tư vấn xây dựng công trình giao thông thủy, từ khảo sát đến giám sát thi công</h1>
-    <p class="hero-lead">${esc(company.name)} đồng hành cùng chủ đầu tư ở mọi bước của dự án cảng biển, luồng hàng hải, đường thủy nội địa, cầu đường, dân dụng và hạ tầng kỹ thuật từ năm ${company.since}.</p>
+    <p class="hero-lead">Đồng hành cùng chủ đầu tư ở mọi bước của dự án cảng biển, luồng hàng hải, đường thủy nội địa, cầu đường, dân dụng và hạ tầng kỹ thuật từ năm ${company.since}.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="/linh-vuc-hoat-dong">Xem lĩnh vực hoạt động</a>
-      <a class="btn btn-ghost" href="/du-an">Xem dự án đã thực hiện</a>
+      <a class="btn btn-primary" href="/du-an">Xem dự án đã thực hiện</a>
+      <a class="btn btn-ghost" href="/linh-vuc-hoat-dong">Lĩnh vực hoạt động</a>
     </div>
   </div>
-  <div class="hero-legend wrap" aria-label="Chứng chỉ năng lực hạng I">
-    <p class="legend-title">Chứng chỉ năng lực hạng I</p>
-    <ul>
-      <li><b>I</b> Thiết kế công trình giao thông</li>
-      <li><b>I</b> Giám sát công trình giao thông</li>
-      <li><b>I</b> Quản lý dự án công trình giao thông</li>
-      <li><b>I</b> Khảo sát địa hình</li>
-    </ul>
+  <div class="slide-dots wrap" role="tablist" aria-label="Chọn ảnh">
+    ${heroSlides.map((sl, i) => `<button type="button" role="tab" aria-label="Ảnh ${i + 1}: ${esc(sl.caption)}" aria-selected="${i === 0}"></button>`).join("")}
   </div>
+</section>
+
+<section class="stats" aria-label="Năng lực nổi bật">
+  <ul class="wrap stats-row">
+    ${stats.map((st) => `<li class="reveal"><strong>${esc(st.value)}</strong><span>${esc(st.label)}</span></li>`).join("")}
+  </ul>
 </section>
 
 <section class="section wrap intro">
@@ -370,7 +386,7 @@ async function pageHome(env, origin) {
     <h2>Dự án đã thực hiện</h2>
     <a class="link-more" href="/du-an">Tất cả dự án</a>
   </div>
-  ${projectCards(projects.slice(0, 4))}
+  ${projectMosaic(projects.slice(0, 5))}
 </section>
 
 <section class="section wrap">

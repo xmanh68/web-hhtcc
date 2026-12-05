@@ -215,3 +215,20 @@ export const maps = {
   headOffice: "https://maps.google.com/maps?q=C%C3%B4ng%20ty%20CP%20t%C6%B0%20v%E1%BA%A5n%20x%C3%A2y%20d%E1%BB%B1ng%20th%C6%B0%C6%A1ng%20m%E1%BA%A1i%20ho%C3%A0ng%20h%C3%A0&t=m&z=15&output=embed&iwloc=near",
   headOfficeLink: "https://www.google.com/maps/search/?api=1&query=C%C3%B4ng+ty+CP+t%C6%B0+v%E1%BA%A5n+x%C3%A2y+d%E1%BB%B1ng+th%C6%B0%C6%A1ng+m%E1%BA%A1i+ho%C3%A0ng+h%C3%A0",
 };
+
+// Ảnh lớn đầu trang chủ (tự chuyển ảnh). THAY ẢNH: chép ảnh mới (nên rộng 1920px, dạng .jpg)
+// vào thư mục public/assets/anh/ rồi sửa "img" bên dưới, ví dụ "/assets/anh/cang-1.jpg".
+export const heroSlides = [
+  { img: "/assets/du-an/hoa-sinh-1.jpg", caption: "Kho – Cảng tổng hợp Hóa Sinh Vàm Cỏ Đồng Nai", link: "/du-an/hoa-sinh-vam-co" },
+  { img: "/assets/du-an/tan-cang-phu-huu-1.jpg", caption: "Nâng cấp cảng Tân Cảng – Phú Hữu", link: "/du-an/tan-cang-phu-huu" },
+  { img: "/assets/du-an/nao-vet-1.jpg", caption: "Nạo vét duy tu các tuyến luồng hàng hải", link: "/du-an/nao-vet-duy-tu-luong-hang-hai" },
+  { img: "/assets/du-an/vict-1.jpg", caption: "Nạo vét duy tu khu nước trước bến – Cảng VICT", link: "/du-an/vict" },
+];
+
+// Dải con số nổi bật: chỉ dùng số liệu có căn cứ.
+export const stats = [
+  { value: "2008", label: "Năm thành lập" },
+  { value: "Hạng I", label: "Thiết kế, giám sát, quản lý dự án công trình giao thông" },
+  { value: "6", label: "Lĩnh vực hoạt động, từ khảo sát đến thi công" },
+  { value: "30.000 DWT", label: "Cầu cảng lớn nhất đã giám sát thi công (Hóa Sinh Vàm Cỏ)" },
+];

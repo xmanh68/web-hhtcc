@@ -1,0 +1,2 @@
+Đặt ảnh công trình chất lượng cao vào thư mục này (nên rộng 1920px, dạng .jpg),
+rồi sửa danh sách heroSlides trong src/content.js để dùng ảnh mới.
