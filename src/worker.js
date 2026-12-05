@@ -218,7 +218,7 @@ function heroChart() {
 }
 
 /* ---------- dự án và bản đồ ---------- */
-const projImg = (p, i = 0) => (p.images && p.images[i] ? `/assets/du-an/${p.images[i]}` : "");
+const projImg = (p, i = 0) => (p.images && p.images[i] ? `/assets/du-an/${p.images[i]}` : "/assets/du-an/cho-anh.svg");
 
 function projectCards(list) {
   return `<ul class="project-grid">${list
@@ -400,7 +400,7 @@ async function pageHome(env, origin) {
     <h2>Dự án đã thực hiện</h2>
     <a class="link-more" href="/du-an">Tất cả dự án</a>
   </div>
-  ${projectMosaic(projects.slice(0, 5))}
+  ${projectMosaic(projects.filter((p) => p.images.length).slice(0, 5))}
 </div></section>
 
 <section class="section screen" data-name="Tin tức"><div class="wrap">

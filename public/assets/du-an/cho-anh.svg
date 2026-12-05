@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d3a9e"/><stop offset="1" stop-color="#0f2266"/></linearGradient></defs>
+<rect width="900" height="600" fill="url(#g)"/>
+<g fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="3">
+<path d="M0 380 Q 112 350 225 380 T 450 380 T 675 380 T 900 380"/>
+<path d="M0 430 Q 112 400 225 430 T 450 430 T 675 430 T 900 430"/>
+<path d="M0 480 Q 112 450 225 480 T 450 480 T 675 480 T 900 480"/>
+</g>
+<path d="M330 300 h240 l-30 40 h-180 z" fill="#ff7e00"/>
+<rect x="400" y="250" width="70" height="50" fill="#ff7e00" opacity=".85"/>
+<text x="450" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#fff" fill-opacity=".85">Ảnh dự án đang cập nhật</text>
+</svg>

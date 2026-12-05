@@ -140,6 +140,21 @@ export const licenses = [
 // Dự án đã thực hiện (lấy từ hhtcc.vn/du-an). Ảnh nằm trong public/assets/du-an/.
 // Thêm dự án mới: chép một khối { ... } và sửa nội dung, ảnh đặt cùng thư mục.
 export const projects = [
+  // Hai dự án luồng tàu do anh Mạnh bổ sung (05/12/2026). Chưa có ảnh: khi có ảnh, chép vào
+  // public/assets/du-an/ và ghi tên tệp vào "images". Chủ đầu tư, phạm vi công việc: bổ sung khi có căn cứ.
+  {
+    slug: "luong-quy-nhon-50000-dwt",
+    title: "Nâng cấp luồng Quy Nhơn cho tàu biển 50.000 DWT",
+    group: "Hàng hải",
+    images: [],
+  },
+  {
+    slug: "nang-cap-luong-cai-mep",
+    title: "Nâng cấp luồng Cái Mép",
+    group: "Hàng hải",
+    time: "Từ năm 2022 đến năm 2024",
+    images: [],
+  },
   {
     slug: "hoa-sinh-vam-co",
     title: "Kho – Cảng tổng hợp Hóa Sinh Vàm Cỏ Đồng Nai",
@@ -231,5 +246,5 @@ export const stats = [
   { value: "2008", label: "Năm thành lập" },
   { value: "Hạng I", label: "Thiết kế, giám sát, quản lý dự án công trình giao thông" },
   { value: "6", label: "Lĩnh vực hoạt động" },
-  { value: "30.000 DWT", label: "Cầu cảng lớn nhất đã giám sát thi công (Hóa Sinh Vàm Cỏ)" },
+  { value: "50.000 DWT", label: "Cỡ tàu lớn nhất trong các dự án đã thực hiện (luồng Quy Nhơn)" },
 ];
