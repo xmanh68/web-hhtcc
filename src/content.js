@@ -201,10 +201,17 @@ export const projects = [
   },
   {
     slug: "cang-chu-lai",
-    title: "Cảng Chu Lai",
+    title: "Mở rộng, nâng cấp bến cảng Chu Lai – bến 5 vạn tấn",
     group: "Hàng hải",
     scope: "Tư vấn giám sát thi công xây dựng",
-    location: "Quảng Nam (nay là TP. Đà Nẵng)",
+    // Thông tin công khai: thilogi.vn, bài ngày 05/02/2025.
+    location: "Khu bến cảng Tam Hiệp, Khu kinh tế mở Chu Lai, Quảng Nam (nay là TP. Đà Nẵng)",
+    time: "Khánh thành ngày 03/02/2025",
+    items: [
+      "Cầu cảng số 2: mở rộng 365 m về phía hạ lưu, nối tiếp bến số 1, nâng tổng chiều dài bến cảng Chu Lai lên 836 m",
+      "Độ sâu trước bến -11,6 m, tiếp nhận tàu container trọng tải đến 50.000 tấn",
+      "Vốn đầu tư dự án mở rộng và nâng cấp bến cảng Chu Lai: 1.590 tỷ đồng",
+    ],
     images: ["chu-lai-1.jpg"],
   },
   {
