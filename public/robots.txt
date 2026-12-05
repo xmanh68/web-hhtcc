@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /quan-tri/
+Disallow: /api/
+Sitemap: https://hhtcc.vn/sitemap.xml

@@ -1,0 +1,20 @@
+{
+  // Cấu hình Cloudflare Workers cho website hhtcc.vn
+  "name": "hhtcc-website",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-10-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "none"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hhtcc",
+      // Thay bằng mã cơ sở dữ liệu D1 của anh (xem HUONG-DAN.md, bước 2)
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "observability": { "enabled": true }
+}

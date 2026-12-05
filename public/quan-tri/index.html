@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quản trị bài viết | Hoàng Hà</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/admin.css?v=1">
+</head>
+<body>
+<header class="bar">
+  <a href="/" class="home">Hoàng Hà · Quản trị</a>
+  <nav id="tabs" hidden>
+    <button data-tab="posts" class="on">Bài viết</button>
+    <button data-tab="messages">Liên hệ</button>
+    <button data-tab="ai">Cổng cho AI</button>
+    <button id="logout" class="link">Đăng xuất</button>
+  </nav>
+</header>
+
+<main>
+  <section id="login" class="card narrow">
+    <h1>Đăng nhập quản trị</h1>
+    <p>Nhập khóa quản trị (ADMIN_KEY) anh đã đặt trên Cloudflare.</p>
+    <form id="login-form">
+      <label>Khóa quản trị<input id="key" type="password" autocomplete="current-password" required></label>
+      <button class="primary">Đăng nhập</button>
+      <p id="login-msg" class="msg" role="alert"></p>
+    </form>
+  </section>
+
+  <section id="posts" hidden>
+    <div class="head">
+      <h1>Bài viết</h1>
+      <button id="new-post" class="primary">Viết bài mới</button>
+    </div>
+    <table class="list">
+      <thead><tr><th>Tiêu đề</th><th>Trạng thái</th><th>Người đăng</th><th>Ngày</th><th></th></tr></thead>
+      <tbody id="post-rows"></tbody>
+    </table>
+  </section>
+
+  <section id="editor" hidden>
+    <div class="head">
+      <h1 id="editor-title">Viết bài mới</h1>
+      <button id="back" class="link">Quay lại danh sách</button>
+    </div>
+    <form id="post-form" class="grid">
+      <div class="main-col">
+        <label>Tiêu đề<input name="title" required maxlength="250"></label>
+        <label>Tóm tắt (hiện ở danh sách tin)<textarea name="summary" rows="2" maxlength="600"></textarea></label>
+        <label>Nội dung
+          <span class="hint">Viết bằng Markdown: ## Tiêu đề mục, **chữ đậm**, - gạch đầu dòng, [chữ](liên kết), ![mô tả](đường dẫn ảnh)</span>
+          <textarea name="content" rows="22" required></textarea>
+        </label>
+      </div>
+      <div class="side-col">
+        <label>Trạng thái
+          <select name="status"><option value="published">Đăng ngay</option><option value="draft">Lưu nháp</option></select>
+        </label>
+        <label>Chuyên mục<input name="category" value="Tin tức" maxlength="60" list="cats"></label>
+        <datalist id="cats"><option>Tin tức</option><option>Pháp lý</option><option>Hoạt động công ty</option><option>Tuyển dụng</option><option>Kiến thức chuyên môn</option></datalist>
+        <label>Ảnh đại diện (đường dẫn ảnh)<input name="cover" type="url" placeholder="https://..."></label>
+        <label>Địa chỉ bài (để trống sẽ tự tạo)<input name="slug" maxlength="100"></label>
+        <label>Ngày đăng<input name="published_at" type="datetime-local"></label>
+        <button class="primary" id="save">Lưu</button>
+        <button type="button" id="preview-btn">Xem trước</button>
+        <p id="save-msg" class="msg" role="status"></p>
+      </div>
+    </form>
+    <div id="preview" class="card prose" hidden></div>
+  </section>
+
+  <section id="messages" hidden>
+    <h1>Yêu cầu liên hệ</h1>
+    <div id="msg-list"></div>
+  </section>
+
+  <section id="ai" hidden class="card">
+    <h1>Cổng đăng bài cho AI</h1>
+    <p>AI của anh đăng bài bằng cách gửi yêu cầu tới địa chỉ dưới đây, kèm khóa <b>AI_KEY</b> (khóa riêng cho AI, khác khóa quản trị). Khóa AI đăng và sửa được bài, không xóa được bài và không xem được liên hệ.</p>
+    <pre id="ai-example"></pre>
+    <p>Các trường: <code>title</code> (bắt buộc), <code>content</code> (bắt buộc, Markdown), <code>summary</code>, <code>category</code>, <code>cover</code> (đường dẫn ảnh), <code>status</code> = <code>published</code> hoặc <code>draft</code>. Muốn duyệt trước khi đăng thì cho AI gửi <code>"status": "draft"</code>, rồi anh bấm Sửa và chọn Đăng ngay.</p>
+    <p>Mô tả đầy đủ cho AI đọc: <a id="api-doc" href="/api">/api</a></p>
+  </section>
+</main>
+<script src="/assets/admin.js?v=1"></script>
+</body>
+</html>
