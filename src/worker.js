@@ -120,8 +120,8 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith("/") ? orig
 <link rel="alternate" type="application/rss+xml" title="Tin tức Hoàng Hà" href="/tin-tuc/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Roboto+Condensed:wght@700&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
@@ -370,7 +370,7 @@ async function pageHome(env, origin) {
     <h2>Dự án đã thực hiện</h2>
     <a class="link-more" href="/du-an">Tất cả dự án</a>
   </div>
-  ${projectCards(projects.slice(0, 6))}
+  ${projectCards(projects.slice(0, 4))}
 </section>
 
 <section class="section wrap">
