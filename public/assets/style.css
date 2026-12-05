@@ -481,3 +481,10 @@ a[href^="tel:"]:hover, a[href^="mailto:"]:hover { color: var(--brand-orange); }
 @media (min-width: 1000px) { .footer-name, .footer-en { white-space: nowrap; } }
 @media (max-width: 999px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid > :first-child { grid-column: 1 / -1; } }
 @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
+
+/* Đầu trang: cân đối cỡ chữ */
+.hero-photo h1 { font-size: clamp(2.1rem, 4vw, 3.25rem); line-height: 1.12; max-width: 14em; margin-bottom: .35em; letter-spacing: -0.025em; }
+.hero-photo .hero-lead { font-size: clamp(1rem, 1.25vw, 1.15rem); line-height: 1.6; max-width: 36em; color: #e8ecfd; }
+.hero-photo .hero-actions { margin-top: 22px; }
+.hero-photo .btn { font-size: .98rem; padding: 12px 20px; }
+@media (max-width: 760px) { .hero-photo h1 { font-size: 2rem; } }

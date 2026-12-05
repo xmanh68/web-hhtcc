@@ -123,7 +123,7 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith("/") ? orig
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 </head>
 <body>
 <a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
@@ -350,8 +350,8 @@ async function pageHome(env, origin) {
     ${heroSlides.map((sl, i) => `<figure class="slide${i === 0 ? " on" : ""}" style="background-image:url('${esc(sl.img)}')"><figcaption><a href="${esc(sl.link)}">${esc(sl.caption)}</a></figcaption></figure>`).join("")}
   </div>
   <div class="wrap hero-inner">
-    <h1>Tư vấn xây dựng công trình hàng hải, từ khảo sát đến giám sát thi công</h1>
-    <p class="hero-lead">Đồng hành cùng chủ đầu tư ở mọi bước của dự án cảng biển, luồng hàng hải, đường thủy nội địa, cầu đường, dân dụng và hạ tầng kỹ thuật từ năm ${company.since}.</p>
+    <h1>Tư vấn xây dựng công trình hàng hải</h1>
+    <p class="hero-lead">Khảo sát, thiết kế, thẩm tra, giám sát và quản lý dự án cho cảng biển, luồng hàng hải, đường thủy nội địa và hạ tầng kỹ thuật. Đồng hành cùng chủ đầu tư từ năm ${company.since}.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="/du-an">Xem dự án đã thực hiện</a>
       <a class="btn btn-ghost" href="/linh-vuc-hoat-dong">Lĩnh vực hoạt động</a>

@@ -230,6 +230,6 @@ export const heroSlides = [
 export const stats = [
   { value: "2008", label: "Năm thành lập" },
   { value: "Hạng I", label: "Thiết kế, giám sát, quản lý dự án công trình giao thông" },
-  { value: "6", label: "Lĩnh vực hoạt động, từ khảo sát đến thi công" },
+  { value: "6", label: "Lĩnh vực hoạt động" },
   { value: "30.000 DWT", label: "Cầu cảng lớn nhất đã giám sát thi công (Hóa Sinh Vàm Cỏ)" },
 ];
