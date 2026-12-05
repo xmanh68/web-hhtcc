@@ -186,6 +186,7 @@ export const projects = [
     slug: "de-chan-song-chan-may-giai-doan-2",
     title: "Đê chắn sóng cảng Chân Mây – giai đoạn 2",
     group: "Hàng hải",
+    scope: "Tư vấn giám sát thi công xây dựng",
     // Thông tin công khai: báo Đầu Tư 08/10/2022, VnEconomy 09/10/2022, báo Đấu thầu 09/09/2022.
     client: "Ban Quản lý dự án đầu tư xây dựng khu vực khu kinh tế, công nghiệp tỉnh Thừa Thiên Huế",
     location: "Xã Lộc Vĩnh, huyện Phú Lộc, tỉnh Thừa Thiên Huế (nay là TP. Huế)",
@@ -202,6 +203,7 @@ export const projects = [
     slug: "cang-chu-lai",
     title: "Cảng Chu Lai",
     group: "Hàng hải",
+    scope: "Tư vấn giám sát thi công xây dựng",
     location: "Quảng Nam (nay là TP. Đà Nẵng)",
     images: ["chu-lai-1.jpg"],
   },
