@@ -1,0 +1,9 @@
+# Cấu hình Cloudflare Pages cho website hhtcc.vn (địa chỉ chạy thử: hhtcc.pages.dev)
+name = "hhtcc"
+pages_build_output_dir = "./public"
+compatibility_date = "2025-10-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hhtcc"
+database_id = "a43d1487-ddc6-48bf-aa70-500d3df9a697"
