@@ -183,6 +183,33 @@ export const projects = [
     ],
   },
   {
+    slug: "de-chan-song-chan-may-giai-doan-2",
+    title: "Đê chắn sóng cảng Chân Mây – giai đoạn 2",
+    group: "Hàng hải",
+    // Thông tin công khai: báo Đầu Tư 08/10/2022, VnEconomy 09/10/2022, báo Đấu thầu 09/09/2022.
+    client: "Ban Quản lý dự án đầu tư xây dựng khu vực khu kinh tế, công nghiệp tỉnh Thừa Thiên Huế",
+    location: "Xã Lộc Vĩnh, huyện Phú Lộc, tỉnh Thừa Thiên Huế (nay là TP. Huế)",
+    time: "Khởi công tháng 10/2022",
+    items: [
+      "Kéo dài đê chắn sóng thêm 300 m, tổng chiều dài đê sau hai giai đoạn 750 m",
+      "Cao độ đỉnh đê +7,0 m; khối phủ RAKUNA IV 40 tấn phía biển, 16 tấn phía cảng",
+      "Che chắn cho tàu đến 70.000 tấn neo đậu tại các bến số 4, 5, 6, 7",
+      "Tổng mức đầu tư khoảng 757 tỷ đồng, vốn ngân sách nhà nước",
+    ],
+    images: ["https://upload.wikimedia.org/wikipedia/commons/7/7d/Pilot_boat%2C_Chan_May_-_port_for_Danang%2C_Vietnam.jpg"],
+    illustrative: "Cảng Chân Mây năm 2009",
+    credits: [
+      { text: "Pilot boat, Chan May – Bruce Tuten, CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Pilot_boat,_Chan_May_-_port_for_Danang,_Vietnam.jpg" },
+    ],
+  },
+  {
+    slug: "cang-chu-lai",
+    title: "Cảng Chu Lai",
+    group: "Hàng hải",
+    location: "Quảng Nam (nay là TP. Đà Nẵng)",
+    images: [],
+  },
+  {
     slug: "hoa-sinh-vam-co",
     title: "Kho – Cảng tổng hợp Hóa Sinh Vàm Cỏ Đồng Nai",
     group: "Hàng hải",
