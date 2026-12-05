@@ -139,7 +139,7 @@ export const licenses = [
 
 // Dự án đã thực hiện (lấy từ hhtcc.vn/du-an). Ảnh nằm trong public/assets/du-an/.
 // Thêm dự án mới: chép một khối { ... } và sửa nội dung, ảnh đặt cùng thư mục.
-export const projects = [
+const allProjects = [
   // Hai dự án luồng tàu do anh Mạnh bổ sung (05/12/2026). Đang dùng ảnh minh họa từ Wikimedia Commons;
   // khi có ảnh dự án thật: chép vào public/assets/du-an/, ghi tên tệp vào "images", xóa "illustrative" và "credits".
   {
@@ -185,6 +185,7 @@ export const projects = [
   {
     slug: "de-chan-song-chan-may-giai-doan-2",
     title: "Đê chắn sóng cảng Chân Mây – giai đoạn 2",
+    hidden: true, // Tạm ẩn theo yêu cầu anh Mạnh (06/12/2026). Xóa dòng này để hiện lại.
     group: "Hàng hải",
     scope: "Tư vấn giám sát thi công xây dựng",
     // Thông tin công khai: báo Đầu Tư 08/10/2022, VnEconomy 09/10/2022, báo Đấu thầu 09/09/2022.
@@ -283,6 +284,9 @@ export const projects = [
     images: ["ben-nghe-1.jpg", "ben-nghe-2.jpg"],
   },
 ];
+
+// Dự án có "hidden: true" không hiện trên web.
+export const projects = allProjects.filter((p) => !p.hidden);
 
 // Bản đồ (Google Maps, không cần khóa)
 export const maps = {
