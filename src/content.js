@@ -207,7 +207,7 @@ export const projects = [
     title: "Cảng Chu Lai",
     group: "Hàng hải",
     location: "Quảng Nam (nay là TP. Đà Nẵng)",
-    images: [],
+    images: ["chu-lai-1.jpg"],
   },
   {
     slug: "hoa-sinh-vam-co",
