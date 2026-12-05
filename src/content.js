@@ -10,7 +10,7 @@ export const company = {
     "Giấy chứng nhận đăng ký kinh doanh số 0305479362 ngày 22/01/2008 (cấp lần 05 ngày 20/11/2020) do Sở Kế hoạch và Đầu tư TP. Hồ Chí Minh cấp",
   licenseCode: "BXD-00003225, HCM-00003225",
   headOffice: "A12/18 đường số 4 nối dài, xã Bình Hưng, TP. Hồ Chí Minh",
-  repOffice: "130 đường số 11, phường Bình Trưng, TP. Hồ Chí Minh",
+  repOffice: "https://maps.google.com/maps?q=C%C3%B4ng%20ty%20CP%20t%C6%B0%20v%E1%BA%A5n%20x%C3%A2y%20d%E1%BB%B1ng%20th%C6%B0%C6%A1ng%20m%E1%BA%A1i%20ho%C3%A0ng%20h%C3%A0&t=m&z=16&output=embed&iwloc=near",
   phone: "028 22 160 320",
   phoneHref: "02822160320",
   hotline: "0909 796 891",
@@ -212,9 +212,9 @@ export const projects = [
 
 // Bản đồ (Google Maps, không cần khóa)
 export const maps = {
-  // Bản đồ nhúng cho 2 địa chỉ. Muốn ghim chính xác hơn: thay chuỗi sau "q=" bằng tên/địa chỉ trên Google Maps.
+  // Bản đồ nhúng cho 2 địa chỉ. Văn phòng đại diện dùng tên công ty trên Google Maps (ghim đúng điểm kinh doanh). Muốn ghim chính xác hơn: thay chuỗi sau "q=" bằng tên/địa chỉ trên Google Maps.
   headOffice: "https://maps.google.com/maps?q=18A%20H%E1%BA%BBm%20A12%2C%20B%C3%ACnh%20H%C6%B0ng%2C%20B%C3%ACnh%20Ch%C3%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh&t=m&z=16&output=embed&iwloc=near",
-  repOffice: "https://maps.google.com/maps?q=130%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2011%2C%20B%C3%ACnh%20Tr%C6%B0ng%2C%20Th%C3%A0nh%20ph%E1%BB%91%20H%E1%BB%93%20Ch%C3%AD%20Minh&t=m&z=16&output=embed&iwloc=near",
+  repOffice: "https://maps.google.com/maps?q=C%C3%B4ng%20ty%20CP%20t%C6%B0%20v%E1%BA%A5n%20x%C3%A2y%20d%E1%BB%B1ng%20th%C6%B0%C6%A1ng%20m%E1%BA%A1i%20ho%C3%A0ng%20h%C3%A0&t=m&z=16&output=embed&iwloc=near",
 };
 
 // Ảnh lớn đầu trang chủ (tự chuyển ảnh). THAY ẢNH: chép ảnh mới (nên rộng 1920px, dạng .jpg)
