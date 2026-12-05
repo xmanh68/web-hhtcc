@@ -278,3 +278,36 @@ IMO cũng cho biết đã hoàn thành chu kỳ kiểm toán đầu tiên theo C
 - India Shipping News, "Stop attacking merchant ships and seafarers: IMO Secretary-General to Member States", 19/09/2026: [https://indiashippingnews.com/international-shipping/stop-attacking-merchant-ships-and-seafarers-imo-secretary-general-to-member-states/](https://indiashippingnews.com/international-shipping/stop-attacking-merchant-ships-and-seafarers-imo-secretary-general-to-member-states/)
 - gCaptain, "World Maritime Day 2026: IMO Warns Shipping Rules Are Under Strain as Seafarers Face Deadly Attacks", 24/09/2026: [https://gcaptain.com/world-maritime-day-2026-imo-warns-shipping-rules-are-under-strain-as-seafarers-face-deadly-attacks/](https://gcaptain.com/world-maritime-day-2026-imo-warns-shipping-rules-are-under-strain-as-seafarers-face-deadly-attacks/)
 ','https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/World_Maritime_Day_Symposium.jpg/1280px-World_Maritime_Day_Symposium.jpg','Quốc tế','draft','claude','2026-09-24T20:00:00+07:00');
+INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('quoc-hoi-thong-qua-luat-dau-thau-sua-doi-2026','Quốc hội thông qua Luật Đấu thầu (sửa đổi), có hiệu lực từ 01/3/2027','Ngày 21/11/2026, Quốc hội thông qua Luật Đấu thầu (sửa đổi) gồm 8 chương, 59 điều, thay thế Luật Đấu thầu số 22/2023/QH15. Luật siết điều kiện chỉ định thầu, kiểm soát chặt việc sửa đổi hợp đồng và làm rõ trách nhiệm thẩm định của chủ đầu tư.','Chiều 21/11/2026, tại kỳ họp thứ hai, Quốc hội khóa XVI đã thông qua Luật Đấu thầu (sửa đổi) với 487/489 đại biểu tham gia biểu quyết tán thành. Luật gồm 8 chương, 59 điều, có hiệu lực từ ngày 01/3/2027 và thay thế Luật Đấu thầu số 22/2023/QH15.
+
+## Những điểm mới đáng chú ý
+
+**Chỉ định thầu và đặt hàng.** Luật bổ sung cơ chế chỉ định thầu, đặt hàng cho các trường hợp đặc thù như nhiệm vụ cấp bách, khẩn cấp, quốc phòng, an ninh, đối ngoại, bảo vệ bí mật nhà nước hoặc có yêu cầu chuyên môn đặc thù. Điều kiện, tiêu chí và giới hạn được quy định chặt. Với dự án cần đẩy nhanh tiến độ, việc chỉ định thầu phải có văn bản xác định của cấp có thẩm quyền. Hạn mức chỉ định thầu và danh mục hàng hóa, dịch vụ được đặt hàng sẽ do Chính phủ quy định. Luật cũng nói rõ các hình thức này không thay thế đấu thầu rộng rãi; chủ đầu tư vẫn có thể chọn đấu thầu rộng rãi kể cả khi gói thầu đủ điều kiện áp dụng hình thức khác.
+
+**Giá gói thầu.** Chính phủ sẽ thu hẹp các trường hợp chỉ dùng một báo giá để xác định giá gói thầu, quy định rõ trách nhiệm chủ đầu tư khi thu thập báo giá và khuyến khích lập giá dựa trên mức trung bình của nhiều báo giá và giá trúng thầu của hàng hóa, dịch vụ tương tự.
+
+**Hợp đồng.** Nội dung hợp đồng phải khớp với hồ sơ mời thầu, hồ sơ dự thầu và kết quả lựa chọn nhà thầu. Hợp đồng chỉ được sửa đổi trong những trường hợp đã xác định ngay từ khi ký, nhằm tránh làm sai lệch kết quả đấu thầu.
+
+**Nhà thầu phụ.** Nhà thầu chính luôn chịu trách nhiệm trước chủ đầu tư về phần việc do nhà thầu phụ thực hiện. Luật không ấn định cứng tỷ lệ công việc được giao cho nhà thầu phụ, để linh hoạt theo từng gói thầu.
+
+## Liên quan trực tiếp đến đơn vị tư vấn
+
+Luật giao chủ đầu tư chịu trách nhiệm tổ chức thẩm định trong lựa chọn nhà thầu và cho phép thuê tổ chức tư vấn đủ năng lực, kinh nghiệm để thẩm định. Việc có dùng đơn vị thẩm định độc lập hay không do chủ đầu tư quyết định, căn cứ tính chất, quy mô và mức độ phức tạp của gói thầu, đi kèm trách nhiệm giải trình. Quy định này mở ra nhu cầu đối với dịch vụ tư vấn đấu thầu, thẩm định hồ sơ có chất lượng.
+
+## Thời điểm áp dụng
+
+- Luật có hiệu lực từ 01/3/2027; riêng khoản 4 Điều 35 có hiệu lực từ 01/7/2027.
+- Việc lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh tiếp tục áp dụng Luật số 22/2023/QH15 đến trước ngày 01/7/2027, để khớp với Luật Đất đai, Luật Nhà ở và Luật Kinh doanh bất động sản (sửa đổi).
+- Nhiều nội dung chi tiết như hạn mức chỉ định thầu, danh mục đặt hàng sẽ được quy định trong nghị định hướng dẫn. Chủ đầu tư và nhà thầu nên theo dõi các văn bản này để chuẩn bị.
+
+---
+
+*Ảnh minh họa: cảng Cát Lái, tác giả Bem photography, Wikimedia Commons, giấy phép CC BY 2.0 ([xem ảnh gốc](https://commons.wikimedia.org/wiki/File:C%E1%BA%A3ng_C%C3%A1t_L%C3%A1i.jpg)).*
+
+**Nguồn tham khảo** (bài viết được biên soạn lại, số liệu theo các nguồn sau):
+
+- VietnamPlus (TTXVN), "487 đại biểu bấm nút thông qua Luật Đấu thầu (sửa đổi)", 21/11/2026: [https://www.vietnamplus.vn/487-dai-bieu-bam-nut-thong-qua-luat-dau-thau-sua-doi-post1149834.vnp](https://www.vietnamplus.vn/487-dai-bieu-bam-nut-thong-qua-luat-dau-thau-sua-doi-post1149834.vnp)
+- Báo Công Thương, "Luật Đấu thầu (sửa đổi): Quy định rõ trách nhiệm chủ đầu tư trong thu thập báo giá", 21/11/2026: [https://congthuong.vn/luat-dau-thau-sua-doi-quy-dinh-ro-trach-nhiem-chu-dau-tu-trong-thu-thap-bao-gia-482154.html](https://congthuong.vn/luat-dau-thau-sua-doi-quy-dinh-ro-trach-nhiem-chu-dau-tu-trong-thu-thap-bao-gia-482154.html)
+- Báo Công an Nhân dân, "Thông qua Luật Đấu thầu sửa đổi, mở rộng các hình thức chỉ định thầu, đặt hàng", 21/11/2026: [https://cand.vn/thong-qua-luat-dau-thau-sua-doi-mo-rong-cac-hinh-thuc-chi-dinh-thau-dat-hang-post828362.html](https://cand.vn/thong-qua-luat-dau-thau-sua-doi-mo-rong-cac-hinh-thuc-chi-dinh-thau-dat-hang-post828362.html)
+- Tạp chí Diễn đàn Doanh nghiệp, "Luật Đấu thầu (sửa đổi): Siết chặt chỉ định thầu và kiểm soát sửa đổi hợp đồng", 21/11/2026: [https://diendandoanhnghiep.vn/luat-dau-thau-sua-doi-siet-chat-chi-dinh-thau-va-kiem-soat-sua-doi-hop-dong-10187823.html](https://diendandoanhnghiep.vn/luat-dau-thau-sua-doi-siet-chat-chi-dinh-thau-va-kiem-soat-sua-doi-hop-dong-10187823.html)
+','https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/C%E1%BA%A3ng_C%C3%A1t_L%C3%A1i.jpg/1280px-C%E1%BA%A3ng_C%C3%A1t_L%C3%A1i.jpg','Pháp luật','draft','claude','2026-11-21T17:00:00+07:00');
