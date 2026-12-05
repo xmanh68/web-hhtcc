@@ -71,6 +71,11 @@ Toàn bộ thông tin công ty, lĩnh vực hoạt động và chứng chỉ nă
 | `public/assets/style.css` | Giao diện |
 | `public/quan-tri/` | Trang quản trị bài viết |
 | `schema.sql` | Cấu trúc cơ sở dữ liệu |
+| `seed/` | Bài viết soạn sẵn ở dạng nháp (ví dụ 10 tin hàng hải quý 3/2026) |
 | `wrangler.toml` | Cấu hình Cloudflare Pages và cơ sở dữ liệu |
 
 Chạy thử trên máy (dành cho người kỹ thuật): `npm install`, tạo tệp `.dev.vars` có `ADMIN_KEY=...` và `AI_KEY=...`, chạy `npm run db:init:local` rồi `npm run dev`. Lệnh `npm run build` đóng gói `src/worker.js` thành `public/_worker.js`.
+
+
+## Nạp bài viết soạn sẵn
+Thư mục `seed/` chứa bài soạn sẵn ở trạng thái nháp, chưa hiện trên web. Nạp vào cơ sở dữ liệu thật bằng lệnh `npx wrangler d1 execute hhtcc --remote --file=seed/tin-hang-hai-quy3-2026.sql` (bài trùng địa chỉ sẽ được bỏ qua). Sau đó vào trang quản trị, xem lại và bấm đăng từng bài. Tệp `.json` cùng tên có nội dung giống hệt, dùng được để gửi qua `POST /api/posts`.
