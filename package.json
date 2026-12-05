@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "build": "esbuild src/worker.js --bundle --format=esm --platform=neutral --main-fields=module,main --outfile=public/_worker.js",
+    "dev": "npm run build && wrangler pages dev",
     "db:init": "wrangler d1 execute hhtcc --remote --file=schema.sql",
     "db:init:local": "wrangler d1 execute hhtcc --local --file=schema.sql"
   },
@@ -12,6 +12,7 @@
     "marked": "^15.0.0"
   },
   "devDependencies": {
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.0.0",
+    "esbuild": "^0.25.0"
   }
 }

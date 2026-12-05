@@ -1,4 +1,4 @@
-// Website Công ty Hoàng Hà (hhtcc.vn) chạy trên Cloudflare Workers + D1.
+// Website Công ty Hoàng Hà (hhtcc.vn) chạy trên Cloudflare Pages (chế độ _worker.js) + D1.
 // Trang công khai được dựng tại máy chủ; ảnh, CSS, trang quản trị nằm trong thư mục public/.
 import { Marked } from "marked";
 import { company, vision, mission, values, services, licenses, projects, maps } from "./content.js";
