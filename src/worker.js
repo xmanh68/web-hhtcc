@@ -98,13 +98,13 @@ const NAV = [
   ["/lien-he", "Liên hệ"],
 ];
 
-function layout({ title, description, path = "/", body, origin = "https://hhtcc.vn", image = "" }) {
+function layout({ title, description, path = "/", body, origin = "https://hhtcc.vn", image = "", home = false }) {
   const fullTitle = path === "/" ? `${company.name}` : `${title} | ${company.shortName}`;
   const desc = description || "Tư vấn quản lý dự án, thiết kế, giám sát, khảo sát công trình giao thông thủy, cảng biển, dân dụng và hạ tầng kỹ thuật.";
   const active = (href) => (href === "/" ? path === "/" : path === href || path.startsWith(href + "/"));
   const nav = NAV.map(([h, t]) => `<a href="${h}"${active(h) ? ' aria-current="page"' : ""}>${t}</a>`).join("");
   return `<!doctype html>
-<html lang="vi">
+<html lang="vi"${home ? ' class="home-snap"' : ""}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -116,12 +116,14 @@ function layout({ title, description, path = "/", body, origin = "https://hhtcc.
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
 ${image ? `<meta property="og:image" content="${esc(image.startsWith("/") ? origin + image : image)}">` : ""}
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Tin tức Hoàng Hà" href="/tin-tuc/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=5">
+<link rel="stylesheet" href="/assets/style.css?v=6">
 </head>
 <body>
 <a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
@@ -169,7 +171,7 @@ ${body}
   </div>
 </footer>
 <a class="call-fab" href="tel:${company.hotlineHref}" aria-label="Gọi ${company.hotline}">Gọi ngay</a>
-<script src="/assets/site.js?v=1" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 </body>
 </html>`;
 }
@@ -246,8 +248,8 @@ function projectMosaic(list) {
     .join("")}</ul>`;
 }
 
-function mapBlock() {
-  return `<section class="map-band" aria-labelledby="ban-do">
+function mapBlock(screen = false) {
+  return `<section class="map-band${screen ? " screen" : ""}"${screen ? ' data-name="Liên hệ"' : ""} aria-labelledby="ban-do">
   <div class="wrap map-grid">
     <div class="map-info">
       <h2 id="ban-do">Địa chỉ</h2>
@@ -335,7 +337,7 @@ function postRows(posts) {
 async function pageHome(env, origin) {
   const posts = await latestPosts(env, 4);
   const body = `
-<section class="hero hero-photo" aria-label="Giới thiệu">
+<section class="hero hero-photo screen" data-name="Trang đầu" aria-label="Giới thiệu">
   <div class="slides">
     ${heroSlides.map((sl, i) => `<figure class="slide${i === 0 ? " on" : ""}" style="background-image:url('${esc(sl.img)}')"><figcaption><a href="${esc(sl.link)}">${esc(sl.caption)}</a></figcaption></figure>`).join("")}
   </div>
@@ -352,13 +354,10 @@ async function pageHome(env, origin) {
   </div>
 </section>
 
-<section class="stats" aria-label="Năng lực nổi bật">
-  <ul class="wrap stats-row">
-    ${stats.map((st) => `<li class="reveal"><strong>${esc(st.value)}</strong><span>${esc(st.label)}</span></li>`).join("")}
-  </ul>
-</section>
 
-<section class="section wrap intro">
+
+<section class="screen screen-intro" data-name="Giới thiệu">
+<div class="section wrap intro">
   <div>
     <h2>Về Hoàng Hà</h2>
   </div>
@@ -366,9 +365,16 @@ async function pageHome(env, origin) {
     ${company.intro.map((p) => `<p>${esc(p)}</p>`).join("")}
     <p><a class="link-more" href="/gioi-thieu">Tầm nhìn, sứ mệnh và giá trị cốt lõi</a></p>
   </div>
+  <img class="intro-photo" src="/assets/du-an/tan-cang-phu-huu-2.jpg" alt="Cảng Tân Cảng – Phú Hữu" loading="lazy">
+</div>
+<div class="stats" aria-label="Năng lực nổi bật">
+  <ul class="wrap stats-row">
+    ${stats.map((st) => `<li class="reveal"><strong>${esc(st.value)}</strong><span>${esc(st.label)}</span></li>`).join("")}
+  </ul>
+</div>
 </section>
 
-<section class="section services-band">
+<section class="section services-band screen" data-name="Lĩnh vực">
   <div class="wrap">
     <h2>Lĩnh vực hoạt động</h2>
     <ol class="service-index">
@@ -381,26 +387,26 @@ async function pageHome(env, origin) {
   </div>
 </section>
 
-<section class="section wrap">
+<section class="section screen" data-name="Dự án"><div class="wrap">
   <div class="section-head">
     <h2>Dự án đã thực hiện</h2>
     <a class="link-more" href="/du-an">Tất cả dự án</a>
   </div>
   ${projectMosaic(projects.slice(0, 5))}
-</section>
+</div></section>
 
-<section class="section wrap">
+<section class="section screen" data-name="Tin tức"><div class="wrap">
   <div class="section-head">
     <h2>Tin tức</h2>
     <a class="link-more" href="/tin-tuc">Tất cả bài viết</a>
   </div>
   ${posts.length ? postRows(posts) : `<p class="empty">Chưa có bài viết nào. Bài viết mới sẽ hiện ở đây ngay khi được đăng.</p>`}
-</section>
+</div></section>
 
-${mapBlock()}
+${mapBlock(true)}
 
 `;
-  return layout({ title: "Trang chủ", path: "/", body, origin });
+  return layout({ title: "Trang chủ", path: "/", body, origin, home: true });
 }
 
 function pageAbout(origin) {
