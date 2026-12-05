@@ -10,7 +10,7 @@ export const company = {
     "Giấy chứng nhận đăng ký kinh doanh số 0305479362 ngày 22/01/2008 (cấp lần 05 ngày 20/11/2020) do Sở Kế hoạch và Đầu tư TP. Hồ Chí Minh cấp",
   licenseCode: "BXD-00003225, HCM-00003225",
   headOffice: "A12/18 đường số 4 nối dài, xã Bình Hưng, TP. Hồ Chí Minh",
-  repOffice: "https://maps.google.com/maps?q=C%C3%B4ng%20ty%20CP%20t%C6%B0%20v%E1%BA%A5n%20x%C3%A2y%20d%E1%BB%B1ng%20th%C6%B0%C6%A1ng%20m%E1%BA%A1i%20ho%C3%A0ng%20h%C3%A0&t=m&z=16&output=embed&iwloc=near",
+  repOffice: "130 đường số 11, phường Bình Trưng, TP. Hồ Chí Minh",
   phone: "028 22 160 320",
   phoneHref: "02822160320",
   hotline: "0909 796 891",
