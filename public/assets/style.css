@@ -457,3 +457,27 @@ h3 { font-size: 1.08rem; }
   .home-snap .s-lead { font-size: .98rem; }
   .home-snap .post-list h3 { font-size: 1.1rem; }
 }
+
+/* Hai ô bản đồ */
+.map-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; margin-bottom: 16px; }
+.map-head h2 { margin: 0; }
+.map-head p { margin: 0; color: var(--ink-2); }
+.map-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 760px) { .map-pair { grid-template-columns: 1fr; } }
+.map-cell { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.map-cell figcaption { font-size: .95rem; font-weight: 500; }
+.map-cell .map { min-height: 300px; flex: 1; }
+.contact-map .map-cell .map { min-height: 340px; }
+@media (min-width: 1024px) and (min-height: 680px) {
+  .home-snap .map-cell .map { min-height: 0; height: min(40vh, 360px); flex: none; }
+}
+
+/* Số điện thoại, email: không gạch chân */
+a[href^="tel:"], a[href^="mailto:"] { text-decoration: none; }
+a[href^="tel:"]:hover, a[href^="mailto:"]:hover { color: var(--brand-orange); }
+
+/* Chân trang: tên công ty trên 1 dòng ở máy tính */
+.footer-grid { grid-template-columns: minmax(460px, 1.6fr) 1.2fr .8fr; }
+@media (min-width: 1000px) { .footer-name, .footer-en { white-space: nowrap; } }
+@media (max-width: 999px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid > :first-child { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }

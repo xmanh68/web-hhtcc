@@ -100,7 +100,7 @@ const NAV = [
 
 function layout({ title, description, path = "/", body, origin = "https://hhtcc.vn", image = "", home = false }) {
   const fullTitle = path === "/" ? `${company.name}` : `${title} | ${company.shortName}`;
-  const desc = description || "Tư vấn quản lý dự án, thiết kế, giám sát, khảo sát công trình giao thông thủy, cảng biển, dân dụng và hạ tầng kỹ thuật.";
+  const desc = description || "Tư vấn quản lý dự án, thiết kế, giám sát, khảo sát công trình hàng hải, cảng biển, dân dụng và hạ tầng kỹ thuật.";
   const active = (href) => (href === "/" ? path === "/" : path === href || path.startsWith(href + "/"));
   const nav = NAV.map(([h, t]) => `<a href="${h}"${active(h) ? ' aria-current="page"' : ""}>${t}</a>`).join("");
   return `<!doctype html>
@@ -123,7 +123,7 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith("/") ? orig
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=6">
+<link rel="stylesheet" href="/assets/style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
@@ -248,17 +248,25 @@ function projectMosaic(list) {
     .join("")}</ul>`;
 }
 
+function mapPair() {
+  const cell = (label, addr, src) => `<figure class="map-cell">
+      <figcaption><span class="muted">${label}</span><br>${esc(addr)}</figcaption>
+      <iframe class="map" title="Bản đồ ${label}" src="${src}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </figure>`;
+  return `<div class="map-pair">
+    ${cell("Trụ sở chính", company.headOffice, maps.headOffice)}
+    ${cell("Văn phòng đại diện", company.repOffice, maps.repOffice)}
+  </div>`;
+}
+
 function mapBlock(screen = false) {
   return `<section class="map-band${screen ? " screen" : ""}"${screen ? ' data-name="Liên hệ"' : ""} aria-labelledby="ban-do">
-  <div class="wrap map-grid">
-    <div class="map-info">
+  <div class="wrap">
+    <div class="map-head">
       <h2 id="ban-do">Địa chỉ</h2>
-      <p><span class="muted">Trụ sở chính</span><br>${esc(company.headOffice)}</p>
-      <p><span class="muted">Văn phòng đại diện</span><br>${esc(company.repOffice)}</p>
-      <p><span class="muted">Điện thoại</span><br><a href="tel:${company.phoneHref}">${company.phone}</a> · <a href="tel:${company.hotlineHref}">${company.hotline}</a></p>
-      <p><a class="link-more" href="${maps.headOfficeLink}" target="_blank" rel="noopener">Mở chỉ đường trên Google Maps</a></p>
+      <p>Điện thoại <a href="tel:${company.phoneHref}">${company.phone}</a> · Di động <a href="tel:${company.hotlineHref}">${company.hotline}</a> · Email <a href="mailto:${company.email}">${company.email}</a></p>
     </div>
-    <iframe class="map" title="Bản đồ vị trí Công ty Hoàng Hà" src="${maps.headOffice}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    ${mapPair()}
   </div>
 </section>`;
 }
@@ -342,7 +350,7 @@ async function pageHome(env, origin) {
     ${heroSlides.map((sl, i) => `<figure class="slide${i === 0 ? " on" : ""}" style="background-image:url('${esc(sl.img)}')"><figcaption><a href="${esc(sl.link)}">${esc(sl.caption)}</a></figcaption></figure>`).join("")}
   </div>
   <div class="wrap hero-inner">
-    <h1>Tư vấn xây dựng công trình giao thông thủy, từ khảo sát đến giám sát thi công</h1>
+    <h1>Tư vấn xây dựng công trình hàng hải, từ khảo sát đến giám sát thi công</h1>
     <p class="hero-lead">Đồng hành cùng chủ đầu tư ở mọi bước của dự án cảng biển, luồng hàng hải, đường thủy nội địa, cầu đường, dân dụng và hạ tầng kỹ thuật từ năm ${company.since}.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="/du-an">Xem dự án đã thực hiện</a>
@@ -457,7 +465,7 @@ function pageServices(origin) {
 <section class="page-head">
   <div class="wrap">
     <h1>Lĩnh vực hoạt động</h1>
-    <p class="lead">Sáu nhóm dịch vụ bao trùm vòng đời dự án xây dựng, thế mạnh là công trình giao thông thủy: cảng biển, luồng hàng hải và đường thủy nội địa.</p>
+    <p class="lead">Sáu nhóm dịch vụ bao trùm vòng đời dự án xây dựng, thế mạnh là công trình hàng hải: cảng biển, luồng hàng hải và đường thủy nội địa.</p>
   </div>
 </section>
 <div class="wrap service-detail">
@@ -555,8 +563,7 @@ function pageContact(origin, state = "") {
   </form>
 </section>
 <section class="wrap contact-map">
-  <iframe class="map" title="Bản đồ vị trí Công ty Hoàng Hà" src="${maps.headOffice}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-  <p><a class="link-more" href="${maps.headOfficeLink}" target="_blank" rel="noopener">Mở chỉ đường trên Google Maps</a></p>
+  ${mapPair()}
 </section>`;
   return layout({ title: "Liên hệ", path: "/lien-he", body, origin });
 }

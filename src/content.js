@@ -143,7 +143,7 @@ export const projects = [
   {
     slug: "hoa-sinh-vam-co",
     title: "Kho – Cảng tổng hợp Hóa Sinh Vàm Cỏ Đồng Nai",
-    group: "Giao thông thủy",
+    group: "Hàng hải",
     client: "Công ty Cổ phần Hóa sinh Vàm Cỏ Đồng Nai",
     location: "Huyện Nhơn Trạch, tỉnh Đồng Nai",
     time: "Từ năm 2017",
@@ -160,7 +160,7 @@ export const projects = [
   {
     slug: "nao-vet-duy-tu-luong-hang-hai",
     title: "Nạo vét duy tu các tuyến luồng hàng hải",
-    group: "Giao thông thủy",
+    group: "Hàng hải",
     client: "Cục Hàng hải Việt Nam",
     representative: "Tổng Công ty Bảo đảm an toàn hàng hải miền Nam / miền Bắc",
     images: ["nao-vet-1.jpg", "nao-vet-2.jpg", "nao-vet-3.jpg"],
@@ -186,13 +186,13 @@ export const projects = [
   {
     slug: "tan-cang-phu-huu",
     title: "Nâng cấp cảng Tân Cảng – Phú Hữu",
-    group: "Giao thông thủy",
+    group: "Hàng hải",
     images: ["tan-cang-phu-huu-1.jpg", "tan-cang-phu-huu-2.jpg"],
   },
   {
     slug: "vict",
     title: "Nạo vét duy tu khu nước trước bến cầu tàu – Cảng VICT",
-    group: "Giao thông thủy",
+    group: "Hàng hải",
     images: ["vict-1.jpg", "vict-2.jpg"],
   },
   {
@@ -205,15 +205,16 @@ export const projects = [
   {
     slug: "ben-nghe",
     title: "Cảng Bến Nghé",
-    group: "Giao thông thủy",
+    group: "Hàng hải",
     images: ["ben-nghe-1.jpg", "ben-nghe-2.jpg"],
   },
 ];
 
 // Bản đồ (Google Maps, không cần khóa)
 export const maps = {
-  headOffice: "https://maps.google.com/maps?q=C%C3%B4ng%20ty%20CP%20t%C6%B0%20v%E1%BA%A5n%20x%C3%A2y%20d%E1%BB%B1ng%20th%C6%B0%C6%A1ng%20m%E1%BA%A1i%20ho%C3%A0ng%20h%C3%A0&t=m&z=15&output=embed&iwloc=near",
-  headOfficeLink: "https://www.google.com/maps/search/?api=1&query=C%C3%B4ng+ty+CP+t%C6%B0+v%E1%BA%A5n+x%C3%A2y+d%E1%BB%B1ng+th%C6%B0%C6%A1ng+m%E1%BA%A1i+ho%C3%A0ng+h%C3%A0",
+  // Bản đồ nhúng cho 2 địa chỉ. Muốn ghim chính xác hơn: thay chuỗi sau "q=" bằng tên/địa chỉ trên Google Maps.
+  headOffice: "https://maps.google.com/maps?q=18A%20H%E1%BA%BBm%20A12%2C%20B%C3%ACnh%20H%C6%B0ng%2C%20B%C3%ACnh%20Ch%C3%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh&t=m&z=16&output=embed&iwloc=near",
+  repOffice: "https://maps.google.com/maps?q=130%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2011%2C%20B%C3%ACnh%20Tr%C6%B0ng%2C%20Th%C3%A0nh%20ph%E1%BB%91%20H%E1%BB%93%20Ch%C3%AD%20Minh&t=m&z=16&output=embed&iwloc=near",
 };
 
 // Ảnh lớn đầu trang chủ (tự chuyển ảnh). THAY ẢNH: chép ảnh mới (nên rộng 1920px, dạng .jpg)
