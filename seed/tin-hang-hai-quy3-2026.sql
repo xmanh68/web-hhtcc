@@ -1,31 +1,5 @@
 -- 10 bài tin hàng hải quý 3/2026, trạng thái NHÁP (draft). Chạy: npx wrangler d1 execute hhtcc --remote --file=seed/tin-hang-hai-quy3-2026.sql
 -- Bỏ qua nếu bài cùng slug đã có.
-INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('cang-bien-my-thuy-quang-tri-chuan-bi-dua-vao-khai-thac','Cảng biển Mỹ Thủy (Quảng Trị) chuẩn bị đưa hai bến đầu tiên vào khai thác','Chủ đầu tư cảng Mỹ Thủy cho biết sẽ đưa cảng vào vận hành trong tháng 7/2026. Giai đoạn 1 gồm bến số 1 và số 2, đón tàu tới 100.000 tấn.','Đầu tháng 7/2026, Công ty CP Liên doanh Cảng quốc tế Mỹ Thủy (MTIP) cho biết sẽ đưa cảng biển Mỹ Thủy tại xã Mỹ Thủy, tỉnh Quảng Trị vào vận hành, khai thác ngay trong tháng 7. Các hạng mục chính của giai đoạn đầu cơ bản đã xong hoặc đang hoàn thiện.
-
-## Quy mô dự án
-
-- Chủ trương đầu tư được Thủ tướng phê duyệt tại Quyết định 16/QĐ-TTg ngày 04/01/2019; tổng mức đầu tư trên 14.200 tỷ đồng.
-- Toàn dự án rộng 685 ha, gồm 10 bến.
-- Giai đoạn 1 (bến số 1 và số 2) khởi công tháng 3/2024; bến thiết kế cho tàu tới 100.000 tấn, mép bến dài tổng cộng 1.300 m, rộng 50 m.
-- Khi mở rộng vào thời điểm phù hợp, cảng sẽ được nghiên cứu để đón tàu tới 350.000 tấn.
-
-## Các việc còn lại trước khi khai thác
-
-Theo kế hoạch của chủ đầu tư, trong tháng 7 cần hoàn thiện hồ sơ giấy phép môi trường, đẩy nhanh các công trình bảo vệ môi trường và trình hồ sơ công bố mã cảng, công nhận địa điểm làm thủ tục hải quan. Doanh nghiệp đã mua sắm thiết bị vận hành và huấn luyện an toàn, phòng cháy chữa cháy, hóa chất cho người lao động.
-
-Khi đi vào hoạt động, Mỹ Thủy được kỳ vọng trở thành thêm một cửa ngõ biển cho khu vực Bắc Trung Bộ.
-
-*Ghi chú: các nguồn đọc được tại thời điểm soạn bài là tin báo trước kế hoạch; chưa có xác nhận cảng đã chính thức đón chuyến tàu đầu tiên.*
-
----
-
-*Ảnh minh họa (cảng biển miền Trung, không phải cảng Mỹ Thủy): tác giả Thang Nguyen, Wikimedia Commons, giấy phép CC BY-SA 2.0 ([xem ảnh gốc](https://commons.wikimedia.org/wiki/File:Overlooking_Da_Nang_Port.jpg)).*
-
-**Nguồn tham khảo** (bài viết được biên soạn lại, số liệu theo các nguồn sau):
-
-- TTXVN (vnanet.vn), "Quảng Trị: Cảng biển Mỹ Thủy chính thức khai thác trong tháng 7/2026", 06/07/2026: [https://vnanet.vn/vi/anh/anh-thoi-su-trong-nuoc-1014/quang-tri-cang-bien-my-thuy-chinh-thuc-khai-thac-trong-thang-72026-8869543.html](https://vnanet.vn/vi/anh/anh-thoi-su-trong-nuoc-1014/quang-tri-cang-bien-my-thuy-chinh-thuc-khai-thac-trong-thang-72026-8869543.html)
-- Stockbiz (tổng hợp từ Vietnam+), "Quảng Trị: Cảng biển Mỹ Thủy đi vào vận hành, khai thác trong tháng 7", 06/07/2026: [https://stockbiz.vn/tin-tuc/quang-tri-cang-bien-my-thuy-di-vao-van-hanh-khai-thac-trong-thang-7/40772518](https://stockbiz.vn/tin-tuc/quang-tri-cang-bien-my-thuy-di-vao-van-hanh-khai-thac-trong-thang-7/40772518)
-','https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Overlooking_Da_Nang_Port.jpg/1280px-Overlooking_Da_Nang_Port.jpg','Cảng biển','draft','claude','2026-07-06T15:00:00+07:00');
 INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('tp-hcm-khoi-cong-cang-cai-mep-ha-va-cang-quoc-te-qtm','TP.HCM khởi công liền hai dự án cảng nước sâu đầu tháng 7','Chỉ trong 5 ngày đầu tháng 7/2026, cụm cảng Cái Mép – Thị Vải đón hai lễ khởi công: cảng tổng hợp và container Cái Mép Hạ (khoảng 50.820 tỷ đồng) và Cảng quốc tế QTM.','Đầu tháng 7/2026, nhân dịp kỷ niệm 50 năm thành phố mang tên Chủ tịch Hồ Chí Minh, TP.HCM liên tiếp khởi công hai dự án cảng thuộc cụm cảng nước sâu Cái Mép – Thị Vải.
 
 ## Cái Mép Hạ: vốn khoảng 50.820 tỷ đồng
@@ -119,6 +93,32 @@ Các dự toán nạo vét luồng, vũng quay tàu, khu nước trước bến 
 - LuatVietnam, "Thông tư 59/2026/TT-BXD Định mức kinh tế - kỹ thuật công tác nạo vét công trình hàng hải", cập nhật 15/07/2026: [https://luatvietnam.vn/giao-thong/thong-tu-59-2026-tt-bxd-dinh-muc-kinh-te-ky-thuat-cong-tac-nao-vet-cong-trinh-hang-hai-440390-d1.html](https://luatvietnam.vn/giao-thong/thong-tu-59-2026-tt-bxd-dinh-muc-kinh-te-ky-thuat-cong-tac-nao-vet-cong-trinh-hang-hai-440390-d1.html)
 - Bộ Xây dựng, "Thông tư ban hành Định mức kinh tế - kỹ thuật công tác nạo vét công trình hàng hải", 2026: [https://moc.gov.vn/vn/tin-tuc/1196/95570/thong-tu-ban-hanh-dinh-muc-kinh-te---ky-thuat-cong-tac-nao-vet-cong-trinh-hang-hai.aspx](https://moc.gov.vn/vn/tin-tuc/1196/95570/thong-tu-ban-hanh-dinh-muc-kinh-te---ky-thuat-cong-tac-nao-vet-cong-trinh-hang-hai.aspx)
 ','https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Dredger_Mellina_R04.jpg/1280px-Dredger_Mellina_R04.jpg','Chính sách','draft','claude','2026-07-15T09:00:00+07:00');
+INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('nghi-dinh-289-2026-nd-cp-an-ninh-trat-tu-cua-khau-cang','Nghị định 289/2026/NĐ-CP: quy định mới về thủ tục tàu thuyền tại cửa khẩu cảng do Bộ Công an quản lý','Chính phủ ban hành Nghị định 289/2026/NĐ-CP ngày 21/7/2026 về quản lý, bảo đảm an ninh, trật tự tại cửa khẩu cảng do Bộ Công an quản lý, có hiệu lực từ ngày 01/10/2026.','Ngày 21/7/2026, Chính phủ ban hành Nghị định số 289/2026/NĐ-CP về quản lý, bảo đảm an ninh, trật tự tại cửa khẩu cảng do Bộ Công an quản lý. Nghị định có hiệu lực từ ngày 01/10/2026.
+
+## Phạm vi và đối tượng
+
+- Nghị định quy định thủ tục kiểm soát, kiểm tra, giám sát và cấp giấy phép đối với tàu thuyền và người tại các cửa khẩu cảng do Bộ Công an quản lý; văn bản nêu các cảng Mỹ Tho, Vĩnh Long, Cần Thơ, Hậu Giang.
+- Áp dụng với cơ quan, tổ chức, cá nhân, tàu thuyền và phương tiện Việt Nam và nước ngoài ra, vào, hoạt động tại cửa khẩu cảng; không áp dụng với người và hàng hóa phục vụ nhiệm vụ quốc phòng, an ninh.
+- Nghị định cũng xác định trách nhiệm của thành phố Cần Thơ và các tỉnh Đồng Tháp, Vĩnh Long.
+
+## Một số điểm đáng chú ý
+
+- Tàu nhập cảnh làm thủ tục tại cửa khẩu cảng đầu tiên; tàu xuất cảnh làm thủ tục tại cửa khẩu cảng cuối cùng.
+- Thủ tục được thực hiện theo hình thức điện tử; hình thức thủ công dùng khi hệ thống không hoạt động.
+- Công an cửa khẩu cảng cấp giấy phép xuống tàu và giấy phép đi bờ cho thuyền viên; phụ lục kèm theo có các mẫu giấy phép.
+
+## Lưu ý cho doanh nghiệp
+
+Chủ tàu, đại lý tàu biển và doanh nghiệp cảng ở khu vực Đồng bằng sông Cửu Long nên rà soát lại quy trình làm thủ tục trước ngày 01/10/2026. Bài viết chỉ tóm tắt một số nội dung chính; khi áp dụng cần đọc toàn văn Nghị định.
+
+---
+
+*Ảnh minh họa: sông Hậu nhìn từ bến Ninh Kiều, Cần Thơ, tác giả Hong Phuc Dang, Wikimedia Commons, giấy phép CC BY-SA 4.0 ([xem ảnh gốc](https://commons.wikimedia.org/wiki/File:Bassac_River_-_a_closer_view_by_Ninh_Kieu_Park.jpg)).*
+
+**Nguồn tham khảo** (bài viết được biên soạn lại, số liệu theo các nguồn sau):
+
+- LuatVietnam, "Nghị định 289/2026/NĐ-CP quản lý an ninh trật tự tại cửa khẩu cảng, hiệu lực từ 01/10/2026", cập nhật 22/07/2026: [https://luatvietnam.vn/an-ninh-trat-tu/nghi-dinh-289-2026-nd-cp-quan-ly-an-ninh-trat-tu-tai-cua-khau-cang-hieu-luc-tu-01-10-2026-441066-d1.html](https://luatvietnam.vn/an-ninh-trat-tu/nghi-dinh-289-2026-nd-cp-quan-ly-an-ninh-trat-tu-tai-cua-khau-cang-hieu-luc-tu-01-10-2026-441066-d1.html)
+','https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bassac_River_-_a_closer_view_by_Ninh_Kieu_Park.jpg/1280px-Bassac_River_-_a_closer_view_by_Ninh_Kieu_Park.jpg','Pháp luật','draft','claude','2026-07-22T09:00:00+07:00');
 INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('nao-vet-luong-cho-tau-lon-vao-song-hau-2026-2028','Nạo vét luồng cho tàu biển lớn vào sông Hậu giai đoạn 2026–2028','Dự án nạo vét luồng cho tàu lớn vào sông Hậu đã có giấy phép nhận chìm, dự kiến nạo vét khoảng 7,3 triệu m³ trong 3 năm, riêng năm 2026 hơn 2,4 triệu m³.','Theo Cục Hàng hải và Đường thủy Việt Nam, dự án nạo vét luồng cho tàu biển trọng tải lớn vào sông Hậu đã được cấp giấy phép nhận chìm ở biển và đang làm thủ tục chuẩn bị đầu tư. Dự án nằm trong Kế hoạch bảo trì công trình hàng hải năm 2026 do Bộ Xây dựng phê duyệt.
 
 ## Khối lượng và thông số
@@ -165,42 +165,83 @@ Từ tháng 4/2025, các bến số 3–4 (dài 750 m) và số 5–6 (dài 900 
 
 - Báo Xây dựng, "Đầu tư hơn 250 tỷ đồng nạo vét hơn 1,9 triệu m³ bùn đất luồng Lạch Huyện", 15/08/2026: [https://baoxaydung.vn/dau-tu-hon-250-ty-dong-nao-vet-hon-19-trieu-m-bun-dat-luong-lach-huyen-19226081516341327.htm](https://baoxaydung.vn/dau-tu-hon-250-ty-dong-nao-vet-hon-19-trieu-m-bun-dat-luong-lach-huyen-19226081516341327.htm)
 ','https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lach_Huyen_Port_from_Cai_Vieng_Port.jpg/1280px-Lach_Huyen_Port_from_Cai_Vieng_Port.jpg','Luồng hàng hải','draft','claude','2026-08-15T18:30:00+07:00');
-INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('cao-diem-kiem-tra-tau-bien-tokyo-mou-chang-buoc-hang-hoa','Cao điểm kiểm tra tàu biển từ tháng 9 đến tháng 11: tập trung vào chằng buộc hàng hóa','Tàu biển Việt Nam bước vào đợt kiểm tra tập trung của các nước thành viên Tổ chức hợp tác kiểm tra nhà nước cảng biển khu vực châu Á – Thái Bình Dương, từ tháng 9 đến hết tháng 11/2026.','Cục Hàng hải và Đường thủy Việt Nam cho biết từ tháng 9 đến hết tháng 11/2026, tàu biển của các nước thành viên Tổ chức hợp tác kiểm tra nhà nước cảng biển khu vực châu Á – Thái Bình Dương (Tokyo MOU), trong đó có Việt Nam, sẽ là đối tượng của đợt kiểm tra cao điểm do chính quyền hàng hải các nước thành viên thực hiện. Các khuyến cáo của Cục tập trung vào việc xếp và chằng buộc hàng hóa trên tàu.
+INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('da-nang-dau-tu-ha-tang-dung-chung-cang-lien-chieu-6209-ty','Đà Nẵng đầu tư hơn 6.209 tỷ đồng hoàn thiện hạ tầng dùng chung cảng Liên Chiểu','Phần hạ tầng dùng chung còn lại của cảng Liên Chiểu gồm thêm 920 m đê chắn sóng, 2 bến hàng lỏng, 5,7 km đường và đường sắt chuyên dùng, thực hiện giai đoạn 2026–2030.','HĐND thành phố Đà Nẵng đã thông qua chủ trương đầu tư phần hạ tầng dùng chung còn lại của dự án cảng Liên Chiểu, với tổng mức đầu tư hơn 6.209 tỷ đồng từ ngân sách thành phố và ngân sách Trung ương, thực hiện giai đoạn 2026–2030.
 
-## Cục Hàng hải khuyến cáo chủ tàu và thuyền viên
+## Các hạng mục chính
 
-- Rà soát Sổ tay chằng buộc hàng hóa (CSM): sổ tay phải được phê duyệt và lưu đầy đủ trên tàu.
-- Xếp và chằng buộc hàng đúng theo sổ tay và sơ đồ xếp hàng đã phê duyệt.
-- Có phương án tiếp cận khu vực hàng hóa an toàn và đủ thiết bị chằng buộc di động phù hợp.
-- Thiết bị chằng buộc cố định và di động phải còn tốt, phù hợp với tàu, được kiểm tra và bảo dưỡng đúng quy định.
-- Hàng phải được giữ chắc suốt hành trình để tránh rơi xuống biển.
-- Việc xếp hàng không được che khuất tầm nhìn từ buồng lái.
+- Bồi thường, giải phóng mặt bằng để đầu tư tuyến đường sắt chuyên dùng từ ga Kim Liên vào khu bến cảng Liên Chiểu.
+- Hỗ trợ di dời 3 cầu cảng xăng dầu và 1 cầu cảng xi măng hiện có trong vịnh Đà Nẵng.
+- Xây thêm 920 m đê chắn sóng, nối tiếp đoạn 1.170 m đã hoàn thành.
+- Đầu tư mới 2 bến hàng lỏng thay cho các bến xăng dầu phải di dời.
+- Hệ thống đường giao thông dùng chung dài khoảng 5,7 km.
 
-## Vì sao cần chú ý
+Ban Quản lý các dự án đầu tư cơ sở hạ tầng ưu tiên thành phố làm chủ đầu tư và đã chọn xong đơn vị tư vấn khảo sát, lập báo cáo nghiên cứu tiền khả thi.
 
-Trong các đợt kiểm tra nhà nước cảng biển, tàu có khiếm khuyết nghiêm trọng có thể bị lưu giữ tại cảng, gây chậm trễ và tốn kém cho chủ tàu. Vì vậy, chủ tàu nên rà soát kỹ trước khi tàu đến các cảng nước ngoài trong thời gian này.
+## Tiến độ chung của cảng
+
+- Hạ tầng dùng chung giai đoạn 1 (hơn 3.426 tỷ đồng) đã hoàn thành, công bố ngày 28/3/2026.
+- Tháng 3/2026, thành phố chấp thuận liên danh Hateco – APM Terminals (Hà Lan) làm nhà đầu tư bến cảng container, tổng vốn khoảng 45.268 tỷ đồng, thực hiện gần 10 năm, chia 3 giai đoạn; dự án khởi công ngày 25/4.
+- Đường ven biển nối cảng dài 2,96 km, 6 làn xe, vốn khoảng 1.203 tỷ đồng, đã thi công xong và chuẩn bị đưa vào sử dụng.
+
+Khi hoàn thành, khu bến container Liên Chiểu rộng khoảng 172,6 ha, có 8 bến dài tổng cộng khoảng 2.750 m, đón tàu tới 18.000 TEU, công suất thiết kế khoảng 5,7 triệu TEU mỗi năm (tương đương khoảng 74 triệu tấn hàng).
 
 ---
 
-*Ảnh minh họa: thuyền viên chằng buộc container, tác giả Maersk Line, Wikimedia Commons, giấy phép CC BY-SA 2.0 ([xem ảnh gốc](https://commons.wikimedia.org/wiki/File:Lashing_III_(7807188754).jpg)).*
+*Ảnh minh họa: cảng Đà Nẵng (bến Sông Hàn), tác giả Thang Nguyen, Wikimedia Commons, giấy phép CC BY-SA 2.0 ([xem ảnh gốc](https://commons.wikimedia.org/wiki/File:Overlooking_Da_Nang_Port.jpg)).*
 
 **Nguồn tham khảo** (bài viết được biên soạn lại, số liệu theo các nguồn sau):
 
-- Báo điện tử VTV, "Bước vào cao điểm kiểm tra tàu biển quốc tế", 08/09/2026: [https://vtv.vn/buoc-vao-cao-diem-kiem-tra-tau-bien-quoc-te-100260908055655878.htm](https://vtv.vn/buoc-vao-cao-diem-kiem-tra-tau-bien-quoc-te-100260908055655878.htm)
-','https://upload.wikimedia.org/wikipedia/commons/a/a4/Lashing_III_%287807188754%29.jpg','An toàn hàng hải','draft','claude','2026-09-08T07:00:00+07:00');
-INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('cang-trung-chuyen-quoc-te-can-gio-yeu-cau-khoi-cong-thang-10','TP.HCM yêu cầu khởi công Cảng trung chuyển quốc tế Cần Giờ trong tháng 10/2026','Chủ tịch UBND TP.HCM yêu cầu liên danh nhà đầu tư khởi công Cảng trung chuyển quốc tế Cần Giờ trong tháng 10/2026, đồng thời đẩy nhanh đường kết nối và nạo vét luồng.','Giữa tháng 9/2026, Chủ tịch UBND TP.HCM Nguyễn Văn Được kết luận cuộc họp về dự án Cảng trung chuyển quốc tế Cần Giờ. Thành phố đã chấp thuận nhà đầu tư từ ngày 11/4, nhưng một số việc còn chậm, nên yêu cầu liên danh nhà đầu tư khởi công trong tháng 10/2026 và lập kế hoạch chi tiết từng việc cho đến ngày khởi công.
+- Báo và Phát thanh, Truyền hình Đà Nẵng, "Dự án cảng Liên Chiểu: Triển khai đồng bộ hạ tầng dùng chung", 17/08/2026: [https://baodanang.vn/du-an-cang-lien-chieu-trien-khai-dong-bo-ha-tang-dung-chung-3348929.html](https://baodanang.vn/du-an-cang-lien-chieu-trien-khai-dong-bo-ha-tang-dung-chung-3348929.html)
+','https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Overlooking_Da_Nang_Port.jpg/1280px-Overlooking_Da_Nang_Port.jpg','Xây dựng','draft','claude','2026-08-17T09:30:00+07:00');
+INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('chinh-phu-thong-nhat-du-an-bo-luat-hang-hai-va-duong-thuy-viet-nam','Chính phủ thống nhất dự án Bộ luật Hàng hải và Đường thủy Việt Nam (sửa đổi)','Nghị quyết 223/NQ-CP ngày 10/8/2026 thống nhất nội dung dự án Bộ luật Hàng hải và Đường thủy Việt Nam (sửa đổi), dự kiến trình Quốc hội cho ý kiến tháng 10/2026 và thông qua tháng 5/2027.','Ngày 10/8/2026, Chính phủ ban hành Nghị quyết số 223/NQ-CP về dự án Bộ luật Hàng hải và Đường thủy Việt Nam (sửa đổi). Bộ luật mới sẽ hợp nhất các quy định về hàng hải và giao thông đường thủy nội địa vào một văn bản thống nhất.
 
-## Nhà đầu tư
+## Nội dung Nghị quyết
 
-Liên danh gồm Tổng công ty Hàng hải Việt Nam, Công ty CP Cảng Sài Gòn và Terminal Investment Limited Holding S.A. Theo thông tin thành phố công bố hồi tháng 7, tổng vốn dự án khoảng 129.000 tỷ đồng.
+- Chính phủ cơ bản thống nhất nội dung dự án Bộ luật do Bộ Xây dựng trình.
+- Bộ Xây dựng tiếp tục rà soát, bổ sung để cụ thể hóa Nghị quyết số 20-NQ/TW ngày 28/7/2026 của Trung ương về xây dựng Việt Nam thành quốc gia biển mạnh.
+- Bộ trưởng Bộ Xây dựng được ủy quyền ký tờ trình gửi Quốc hội khóa XVI cho ý kiến tại kỳ họp thứ hai (tháng 10/2026) và xem xét thông qua tại kỳ họp thứ ba (tháng 5/2027).
 
-## Hạ tầng kết nối và luồng
+## Sáu nhóm chính sách lớn
 
-- **Đường bộ:** đoạn từ Phước An đến khu vực kết nối dài khoảng 3 km, yêu cầu khởi công trong tháng 9/2026 và đưa vào sử dụng trong năm 2027.
-- **Đường sắt:** thành phố ủng hộ nghiên cứu kết nối đường sắt tới cụm cảng Cái Mép – Cần Giờ; Becamex đang nghiên cứu tuyến Chơn Thành – Bàu Bàng – An Bình – Cái Mép.
-- **Luồng hàng hải:** đề nghị nạo vét, duy trì luồng Cái Mép – Thị Vải ở độ sâu khoảng 16–18 m; luồng Soài Rạp trước mắt bảo đảm khoảng 9,5 m.
+Trước đó, tại Nghị quyết số 77/NQ-CP ngày 1/4/2026, Chính phủ đã thông qua sáu chính sách của dự án Bộ luật:
 
-Sở Tài chính được giao chủ trì rà soát các thủ tục còn lại để dự án kịp khởi công đúng hạn.
+1. Quản lý nhà nước thống nhất về hàng hải và đường thủy, gắn với chuyển đổi số và chuyển đổi xanh.
+2. Hoàn thiện khung pháp lý về kết cấu hạ tầng hàng hải và đường thủy nội địa.
+3. Thống nhất đăng ký, đăng kiểm và quản lý theo vòng đời đối với tàu biển, tàu sông, tàu ven biển, phương tiện nổi; quản lý an toàn kỹ thuật cho công trình dầu khí và năng lượng tái tạo trên biển.
+4. Phát triển nguồn nhân lực, đào tạo và chế độ lao động của thuyền viên.
+5. Hoàn thiện quy định về vận tải biển và vận tải thủy nội địa.
+6. Thống nhất quy định về an toàn, an ninh, tìm kiếm cứu nạn và ứng phó sự cố.
+
+## Ý nghĩa với ngành xây dựng công trình thủy
+
+Nhóm chính sách về kết cấu hạ tầng sẽ ảnh hưởng trực tiếp đến việc lập quy hoạch, đầu tư, xây dựng và bảo trì cảng, luồng, bến thủy nội địa. Các đơn vị tư vấn, chủ đầu tư nên theo dõi dự thảo trong quá trình Quốc hội thảo luận.
+
+---
+
+*Ảnh minh họa: tàu container tại cảng Lạch Huyện, Hải Phòng, tác giả Nathan.cima, Wikimedia Commons, giấy phép CC BY-SA 4.0 ([xem ảnh gốc](https://commons.wikimedia.org/wiki/File:Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg)).*
+
+**Nguồn tham khảo** (bài viết được biên soạn lại, số liệu theo các nguồn sau):
+
+- LuatVietnam, "Nghị quyết 223/NQ-CP 2026 về dự án Bộ luật Hàng hải và Đường thủy Việt Nam sửa đổi", cập nhật 19/08/2026: [https://luatvietnam.vn/giao-thong/nghi-quyet-223-nq-cp-2026-ve-du-an-bo-luat-hang-hai-va-duong-thuy-viet-nam-sua-doi-444588-d1.html](https://luatvietnam.vn/giao-thong/nghi-quyet-223-nq-cp-2026-ve-du-an-bo-luat-hang-hai-va-duong-thuy-viet-nam-sua-doi-444588-d1.html)
+- Báo Lào Cai (theo Báo Tin tức), "Chính phủ thông qua 6 chính sách của dự án Bộ luật Hàng hải và Đường thủy Việt Nam (sửa đổi)", 02/04/2026: [https://baolaocai.vn/chinh-phu-thong-qua-6-chinh-sach-cua-du-an-bo-luat-hang-hai-va-duong-thuy-viet-nam-sua-doi-post897472.html](https://baolaocai.vn/chinh-phu-thong-qua-6-chinh-sach-cua-du-an-bo-luat-hang-hai-va-duong-thuy-viet-nam-sua-doi-post897472.html)
+','https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg/1280px-Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg','Pháp luật','draft','claude','2026-08-19T09:00:00+07:00');
+INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('ba-cang-viet-nam-trong-top-100-cang-container-the-gioi-2026','Ba cảng Việt Nam tiếp tục có mặt trong top 100 cảng container lớn nhất thế giới','Bảng xếp hạng năm 2026 của Lloyd''s List ghi nhận cảng TP.HCM đứng thứ 23, Hải Phòng thứ 26 (tăng 3 bậc) và Cái Mép thứ 31 thế giới về lượng container thông qua.','Tạp chí hàng hải Lloyd''s List (Anh) vừa công bố bảng xếp hạng 100 cảng container có lượng hàng thông qua lớn nhất thế giới năm 2026. Việt Nam tiếp tục có ba cụm cảng góp mặt.
+
+## Vị trí của các cảng Việt Nam
+
+- **Cảng TP.HCM:** thứ 23 thế giới.
+- **Cảng Hải Phòng:** thứ 26, tăng 3 bậc so với kỳ trước.
+- **Cảng Cái Mép (TP.HCM):** thứ 31.
+
+Đây là lần thứ sáu liên tiếp, kể từ kỳ công bố năm 2021, cả ba cụm cảng cùng có tên trong danh sách.
+
+## Động lực tăng trưởng
+
+Theo đánh giá được báo chí dẫn lại, Hải Phòng thăng hạng nhờ dòng vốn đầu tư nước ngoài vào công nghiệp công nghệ cao ở các tỉnh phía Bắc và năng lực khai thác của khu bến nước sâu Lạch Huyện. Năm nay, tổng lượng hàng qua 100 cảng trong bảng xếp hạng tăng 6,3%, đạt 792,2 triệu TEU, trong đó các cảng châu Á vẫn chiếm ưu thế. Lloyd''s List cũng nhận xét khả năng chống chịu trước biến động đang được coi trọng hơn quy mô đơn thuần.
+
+## Ý nghĩa
+
+Việc duy trì vị trí trong nhóm cảng lớn nhất thế giới cho thấy vai trò ngày càng rõ của cảng biển Việt Nam trong chuỗi cung ứng toàn cầu. Cùng với các dự án đang triển khai ở Lạch Huyện, Cái Mép – Thị Vải, Cần Giờ và Liên Chiểu, năng lực tiếp nhận tàu lớn của hệ thống cảng Việt Nam sẽ còn tăng trong những năm tới.
 
 ---
 
@@ -208,9 +249,8 @@ Sở Tài chính được giao chủ trì rà soát các thủ tục còn lại 
 
 **Nguồn tham khảo** (bài viết được biên soạn lại, số liệu theo các nguồn sau):
 
-- Cảng Sài Gòn (đăng lại từ Tuổi Trẻ Online), "Chủ tịch UBND TP.HCM thúc thủ tục, yêu cầu khởi công siêu cảng Cần Giờ trong tháng 10-2026", 14/09/2026: [https://saigonport.vn/chu-tich-ubnd-tp-hcm-thuc-thu-tuc-yeu-cau-khoi-cong-sieu-cang-can-gio-trong-thang-10-2026/](https://saigonport.vn/chu-tich-ubnd-tp-hcm-thuc-thu-tuc-yeu-cau-khoi-cong-sieu-cang-can-gio-trong-thang-10-2026/)
-- CafeF (theo VTC News), "TP.HCM tiếp nhận đầu tư 3 đại cảng, chuẩn bị quy hoạch lại hệ thống cảng biển", 08/07/2026: [https://cafef.vn/tphcm-tiep-nhan-dau-tu-3-dai-cang-chuan-bi-quy-hoach-lai-he-thong-cang-bien-18826070816475832.chn](https://cafef.vn/tphcm-tiep-nhan-dau-tu-3-dai-cang-chuan-bi-quy-hoach-lai-he-thong-cang-bien-18826070816475832.chn)
-','https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Container_ships_on_Saigon_River.jpg/1280px-Container_ships_on_Saigon_River.jpg','Cảng biển','draft','claude','2026-09-14T11:00:00+07:00');
+- Báo Thanh Niên, "Việt Nam thăng hạng trong top 100 cảng biển lưu thông nhiều hàng hóa nhất thế giới", 08/09/2026: [https://thanhnien.vn/viet-nam-thang-hang-trong-top-100-cang-bien-luu-thong-nhieu-hang-hoa-nhat-the-gioi-185260908100425491.htm](https://thanhnien.vn/viet-nam-thang-hang-trong-top-100-cang-bien-luu-thong-nhieu-hang-hoa-nhat-the-gioi-185260908100425491.htm)
+','https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Container_ships_on_Saigon_River.jpg/1280px-Container_ships_on_Saigon_River.jpg','Cảng biển','draft','claude','2026-09-08T10:30:00+07:00');
 INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('imo-keu-goi-ngung-tan-cong-tau-ngay-hang-hai-the-gioi-2026','IMO kêu gọi ngừng tấn công tàu buôn, Ngày Hàng hải thế giới 2026 hướng tới thực thi','Tổng Thư ký IMO kêu gọi các quốc gia ngừng tấn công tàu thương mại sau 80 vụ tấn công quanh eo biển Hormuz; chủ đề Ngày Hàng hải thế giới 2026–2027 nhấn mạnh việc đưa quy định vào thực tế.','Tháng 9/2026, Tổ chức Hàng hải Quốc tế (IMO) liên tiếp lên tiếng về an toàn thuyền viên trong bối cảnh tàu thương mại bị tấn công ở nhiều vùng biển.
 
 ## Lời kêu gọi tại London
@@ -238,31 +278,3 @@ IMO cũng cho biết đã hoàn thành chu kỳ kiểm toán đầu tiên theo C
 - India Shipping News, "Stop attacking merchant ships and seafarers: IMO Secretary-General to Member States", 19/09/2026: [https://indiashippingnews.com/international-shipping/stop-attacking-merchant-ships-and-seafarers-imo-secretary-general-to-member-states/](https://indiashippingnews.com/international-shipping/stop-attacking-merchant-ships-and-seafarers-imo-secretary-general-to-member-states/)
 - gCaptain, "World Maritime Day 2026: IMO Warns Shipping Rules Are Under Strain as Seafarers Face Deadly Attacks", 24/09/2026: [https://gcaptain.com/world-maritime-day-2026-imo-warns-shipping-rules-are-under-strain-as-seafarers-face-deadly-attacks/](https://gcaptain.com/world-maritime-day-2026-imo-warns-shipping-rules-are-under-strain-as-seafarers-face-deadly-attacks/)
 ','https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/World_Maritime_Day_Symposium.jpg/1280px-World_Maritime_Day_Symposium.jpg','Quốc tế','draft','claude','2026-09-24T20:00:00+07:00');
-INSERT OR IGNORE INTO posts (slug,title,summary,content,cover,category,status,author,published_at) VALUES ('hang-hoa-qua-cang-9-thang-2026-tang-18-phan-tram','9 tháng năm 2026: hàng hóa qua cảng tăng 18%, Lạch Huyện tăng 87%','Hơn 944 triệu tấn hàng hóa qua hệ thống cảng trong 9 tháng năm 2026, tăng 18%; hàng nội địa tăng hơn 28%. Khu bến Lạch Huyện đạt 3,1 triệu TEU, tăng 87%.','Số liệu của Cục Hàng hải và Đường thủy Việt Nam cho thấy hoạt động cảng biển 9 tháng đầu năm 2026 tăng trưởng mạnh, nhất là hàng nội địa.
-
-## Toàn quốc
-
-- Tổng hàng hóa qua hệ thống cảng biển và cảng, bến thủy nội địa: hơn 944,18 triệu tấn, tăng 18% so với cùng kỳ năm 2025.
-- Hàng nội địa hơn 526 triệu tấn, tăng hơn 28%, là nhóm tăng mạnh nhất.
-- Hàng xuất khẩu hơn 168 triệu tấn (tăng khoảng 6%); hàng nhập khẩu hơn 243 triệu tấn (tăng khoảng 9%).
-- Container đạt 27,536 triệu TEU, tăng khoảng 9%.
-- Đội tàu biển Việt Nam có 1.269 tàu, khoảng 8,7 triệu DWT.
-
-Theo Drewry, giá cước container quốc tế cuối tháng 9 đã hạ nhẹ so với đỉnh nhưng vẫn cao hơn khoảng 50% so với cùng kỳ năm trước.
-
-## Hải Phòng và Lạch Huyện
-
-Theo Cảng vụ Hàng hải Hải Phòng, 9 tháng năm 2026 khu bến Lạch Huyện đạt 3,1 triệu TEU, tăng 87%; số lượt tàu ra vào là 3.118, tăng 148%. Toàn hệ thống cảng Hải Phòng đạt 156,3 triệu tấn, tăng 11,8%.
-
-Khu bến hiện có 6 bến, dài khoảng 2,4 km, công suất thiết kế khoảng 4,7 triệu TEU mỗi năm. Hai dự án tiếp theo có tổng vốn khoảng 39.612 tỷ đồng đang hoàn thiện thủ tục: bến số 7–8 (Tân Cảng Sài Gòn hợp tác CMA CGM, công suất 1,9 triệu TEU/năm) và bến số 9–12 (Công ty CP Đầu tư cảng Lạch Huyện, khoảng 24.846 tỷ đồng). Hải Phòng phấn đấu khởi công bến 7–8 và bến 9–10 trong quý IV/2026.
-
----
-
-*Ảnh minh họa: tàu container tại cảng Lạch Huyện, Hải Phòng, tác giả Nathan.cima, Wikimedia Commons, giấy phép CC BY-SA 4.0 ([xem ảnh gốc](https://commons.wikimedia.org/wiki/File:Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg)).*
-
-**Nguồn tham khảo** (bài viết được biên soạn lại, số liệu theo các nguồn sau):
-
-- Báo Xây dựng, "Hàng hóa qua cảng tăng mạnh, hàng nội địa bứt tốc hơn 28%", 29/09/2026: [https://baoxaydung.vn/hang-hoa-qua-cang-tang-manh-hang-noi-dia-but-toc-hon-28-192260929144217182.htm](https://baoxaydung.vn/hang-hoa-qua-cang-tang-manh-hang-noi-dia-but-toc-hon-28-192260929144217182.htm)
-- Báo Hải Phòng, "Hàng hóa thông qua khu bến Lạch Huyện tăng 87% sau 9 tháng", 06/10/2026: [https://baohaiphong.vn/hang-hoa-thong-qua-khu-ben-lach-huyen-tang-87-sau-9-thang-555059.html](https://baohaiphong.vn/hang-hoa-thong-qua-khu-ben-lach-huyen-tang-87-sau-9-thang-555059.html)
-- Báo Hải Phòng, "Lạch Huyện tăng công suất, mở rộng không gian tăng trưởng", 04/10/2026: [https://baohaiphong.vn/lach-huyen-tang-cong-suat-mo-rong-khong-gian-tang-truong-554945.html](https://baohaiphong.vn/lach-huyen-tang-cong-suat-mo-rong-khong-gian-tang-truong-554945.html)
-','https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg/1280px-Container_Ship_at_the_Hai_Phong_International_Container_Terminal_01.jpg','Thị trường','draft','claude','2026-09-29T16:30:00+07:00');
