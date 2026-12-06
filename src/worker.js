@@ -1,5 +1,6 @@
 // Website Công ty Hoàng Hà (hhtcc.vn) chạy trên Cloudflare Pages (chế độ _worker.js) + D1.
 // Trang công khai được dựng tại máy chủ; ảnh, CSS, trang quản trị nằm trong thư mục public/.
+import { handleNoibo } from "./noibo.js";
 import { Marked } from "marked";
 import { company, vision, mission, values, services, licenses, projects, maps, heroSlides, stats } from "./content.js";
 
@@ -726,6 +727,7 @@ async function handleApi(request, env, url) {
   const method = request.method;
 
   if (parts.length === 0) return json(API_DOC);
+  if (parts[0] === "noibo") return handleNoibo(request, env, parts.slice(1));
   if (!env.DB) return json({ error: "Chưa gắn cơ sở dữ liệu D1 (binding DB)" }, 500);
 
   // Bài viết
@@ -847,6 +849,7 @@ const REDIRECTS = {
   "/tuyen-dung": "/lien-he",
   "/video": "/tin-tuc",
   "/login": "/quan-tri/",
+  "/noibo": "/noibo/",
 };
 
 /* ---------- định tuyến ---------- */
@@ -864,7 +867,7 @@ export default {
       }
     }
 
-    if (path.length > 1 && path.endsWith("/") && path !== "/quan-tri/") {
+    if (path.length > 1 && path.endsWith("/") && path !== "/quan-tri/" && path !== "/noibo/") {
       const p = path.replace(/\/+$/, "");
       return Response.redirect(new URL((REDIRECTS[p] || p) + (REDIRECTS[p] ? "" : url.search), origin), 301);
     }

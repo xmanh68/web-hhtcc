@@ -74,3 +74,16 @@ Toàn bộ thông tin công ty, lĩnh vực hoạt động và chứng chỉ nă
 | `wrangler.toml` | Cấu hình Cloudflare Pages và cơ sở dữ liệu |
 
 Chạy thử trên máy (dành cho người kỹ thuật): `npm install`, tạo tệp `.dev.vars` có `ADMIN_KEY=...` và `AI_KEY=...`, chạy `npm run db:init:local` rồi `npm run dev`. Lệnh `npm run build` đóng gói `src/worker.js` thành `public/_worker.js`.
+
+## Trang nội bộ: Hợp đồng, Công văn (thay AppSheet)
+Địa chỉ: `https://hhtcc.pages.dev/noibo/` (không hiện trên trang công khai, đã chặn máy tìm kiếm).
+
+Cài đặt lần đầu:
+1. Tạo bảng mới trong cơ sở dữ liệu: chạy `npm run db:init` (lệnh này chỉ thêm bảng còn thiếu, không đụng bài viết và liên hệ đã có).
+2. Trong dự án Pages `hhtcc` → **Settings → Variables and Secrets**, thêm Secret `NOIBO_KEY` (chuỗi ngẫu nhiên ít nhất 16 ký tự) để nhân viên đăng nhập. `ADMIN_KEY` cũng đăng nhập được.
+3. Triển khai lại (Retry deployment).
+
+Tùy chọn: bảo vệ thêm bằng **Cloudflare Zero Trust → Access**, đặt chính sách cho `/noibo` và `/api/noibo` theo email nhân viên. Khi đó tên người sửa được ghi theo email.
+
+Mỗi lần thêm, sửa, xóa đều ghi vào bảng `nhat_ky`. Không xóa được hợp đồng khi còn văn bản gắn với nó.
+Phần KPI chưa làm, chờ công thức tính của công ty.
