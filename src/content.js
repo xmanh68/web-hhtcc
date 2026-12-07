@@ -304,10 +304,10 @@ export const heroSlides = [
   { img: "/assets/du-an/vict-1.jpg", caption: "Nạo vét duy tu khu nước trước bến – Cảng VICT", link: "/du-an/vict" },
 ];
 
-// Dải con số nổi bật: chỉ dùng số liệu có căn cứ.
+// Dải con số nổi bật: chỉ dùng số liệu có căn cứ (100+ đối tác, 500+ công trình: số liệu anh Mạnh cung cấp 07/12/2026).
 export const stats = [
   { value: "2008", label: "Năm thành lập" },
-  { value: "Hạng I", label: "Thiết kế, giám sát, quản lý dự án công trình giao thông" },
-  { value: "6", label: "Lĩnh vực hoạt động" },
-  { value: "160.000 DWT", label: "Cỡ tàu lớn nhất trong các dự án đã thực hiện (luồng Cái Mép)" },
+  { value: "Hạng I", label: "Giám sát, thiết kế, khảo sát, quản lý dự án" },
+  { value: "100+", label: "Đối tác" },
+  { value: "500+", label: "Công trình đã thực hiện" },
 ];
